@@ -1,5 +1,11 @@
 # ML10 · Phân loại rác thải khi thay đổi môi trường chụp
 
+Mã nguồn được lấy từ repo gốc của nhóm
+[binhan2k06-collab/machine-learning](https://github.com/binhan2k06-collab/machine-learning)
+và tổ chức lại theo cấu trúc gợi ý ở mục 3.6 của đề cương
+(`data/`, `notebooks/`, `src/`, `models/`, `app/`, `reports/`).
+Lịch sử commit và đóng góp của từng thành viên trước khi chuyển repo nằm ở repo gốc.
+
 ## Cấu trúc thư mục
 
 | Thư mục/file | Nội dung |

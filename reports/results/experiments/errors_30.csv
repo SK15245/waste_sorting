@@ -1,0 +1,31 @@
+﻿id,path,actual,predicted,probability,uncertain
+1,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_372.jpg,miscellaneous trash,vegetation,0.83198,False
+2,realwaste-main/RealWaste/Glass/Glass_316.jpg,glass,plastic,0.58262,False
+3,realwaste-main/RealWaste/Glass/Glass_44.jpg,glass,plastic,0.68571,False
+4,realwaste-main/RealWaste/Glass/Glass_382.jpg,glass,plastic,0.63224,False
+5,realwaste-main/RealWaste/Food Organics/Food Organics_267.jpg,food organics,vegetation,0.54849,False
+6,realwaste-main/RealWaste/Plastic/Plastic_147.jpg,plastic,metal,0.60637,False
+7,realwaste-main/RealWaste/Paper/Paper_184.jpg,paper,cardboard,0.62608,False
+8,realwaste-main/RealWaste/Cardboard/Cardboard_123.jpg,cardboard,paper,0.63922,False
+9,realwaste-main/RealWaste/Plastic/Plastic_761.jpg,plastic,cardboard,0.39252,True
+10,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_272.jpg,miscellaneous trash,plastic,0.9587,False
+11,realwaste-main/RealWaste/Paper/Paper_173.jpg,paper,textile trash,0.99321,False
+12,realwaste-main/RealWaste/Plastic/Plastic_41.jpg,plastic,metal,0.65979,False
+13,realwaste-main/RealWaste/Glass/Glass_130.jpg,glass,paper,0.46254,False
+14,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_271.jpg,miscellaneous trash,plastic,0.67891,False
+15,realwaste-main/RealWaste/Cardboard/Cardboard_105.jpg,cardboard,textile trash,0.95498,False
+16,realwaste-main/RealWaste/Glass/Glass_36.jpg,glass,metal,0.53131,False
+17,realwaste-main/RealWaste/Paper/Paper_306.jpg,paper,textile trash,0.70098,False
+18,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_317.jpg,miscellaneous trash,cardboard,0.46781,False
+19,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_385.jpg,miscellaneous trash,food organics,0.38101,True
+20,realwaste-main/RealWaste/Glass/Glass_241.jpg,glass,plastic,0.4839,False
+21,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_183.jpg,miscellaneous trash,textile trash,0.68332,False
+22,realwaste-main/RealWaste/Textile Trash/Textile Trash_78.jpg,textile trash,miscellaneous trash,0.81329,False
+23,realwaste-main/RealWaste/Textile Trash/Textile Trash_236.jpg,textile trash,metal,0.46052,False
+24,realwaste-main/RealWaste/Paper/Paper_144.jpg,paper,cardboard,0.54751,False
+25,realwaste-main/RealWaste/Plastic/Plastic_750.jpg,plastic,miscellaneous trash,0.65965,False
+26,realwaste-main/RealWaste/Metal/Metal_144.jpg,metal,plastic,0.37659,True
+27,realwaste-main/RealWaste/Plastic/Plastic_756.jpg,plastic,miscellaneous trash,0.49316,False
+28,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_185.jpg,miscellaneous trash,textile trash,0.99242,False
+29,realwaste-main/RealWaste/Plastic/Plastic_748.jpg,plastic,miscellaneous trash,0.76369,False
+30,realwaste-main/RealWaste/Plastic/Plastic_66.jpg,plastic,metal,0.6662,False

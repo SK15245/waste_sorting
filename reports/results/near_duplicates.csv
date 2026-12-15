@@ -1,0 +1,45 @@
+﻿image_a,image_b,distance
+realwaste-main/RealWaste/Food Organics/Food Organics_199.jpg,realwaste-main/RealWaste/Food Organics/Food Organics_73.jpg,4
+realwaste-main/RealWaste/Food Organics/Food Organics_81.jpg,realwaste-main/RealWaste/Food Organics/Food Organics_82.jpg,4
+realwaste-main/RealWaste/Food Organics/Food Organics_150.jpg,realwaste-main/RealWaste/Metal/Metal_326.jpg,4
+realwaste-main/RealWaste/Cardboard/Cardboard_132.jpg,realwaste-main/RealWaste/Metal/Metal_559.jpg,4
+realwaste-main/RealWaste/Metal/Metal_655.jpg,realwaste-main/RealWaste/Metal/Metal_658.jpg,2
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_401.jpg,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_70.jpg,4
+realwaste-main/RealWaste/Metal/Metal_738.jpg,realwaste-main/RealWaste/Plastic/Plastic_204.jpg,4
+realwaste-main/RealWaste/Plastic/Plastic_216.jpg,realwaste-main/RealWaste/Plastic/Plastic_218.jpg,2
+realwaste-main/RealWaste/Plastic/Plastic_218.jpg,realwaste-main/RealWaste/Plastic/Plastic_230.jpg,4
+realwaste-main/RealWaste/Plastic/Plastic_688.jpg,realwaste-main/RealWaste/Plastic/Plastic_733.jpg,4
+realwaste-main/RealWaste/Metal/Metal_738.jpg,realwaste-main/RealWaste/Plastic/Plastic_763.jpg,4
+realwaste-main/RealWaste/Plastic/Plastic_204.jpg,realwaste-main/RealWaste/Plastic/Plastic_763.jpg,2
+realwaste-main/RealWaste/Plastic/Plastic_199.jpg,realwaste-main/RealWaste/Plastic/Plastic_774.jpg,4
+realwaste-main/RealWaste/Metal/Metal_127.jpg,realwaste-main/RealWaste/Textile Trash/Textile Trash_219.jpg,4
+dataset-resized/cardboard/cardboard15.jpg,dataset-resized/cardboard/cardboard361.jpg,2
+dataset-resized/cardboard/cardboard386.jpg,dataset-resized/cardboard/cardboard72.jpg,2
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_28.jpg,dataset-resized/metal/metal178.jpg,4
+dataset-resized/metal/metal120.jpg,dataset-resized/metal/metal50.jpg,4
+dataset-resized/metal/metal155.jpg,dataset-resized/metal/metal6.jpg,2
+dataset-resized/glass/glass115.jpg,dataset-resized/metal/metal91.jpg,0
+dataset-resized/paper/paper101.jpg,dataset-resized/paper/paper108.jpg,0
+dataset-resized/paper/paper180.jpg,dataset-resized/paper/paper284.jpg,4
+dataset-resized/paper/paper305.jpg,dataset-resized/paper/paper308.jpg,0
+dataset-resized/paper/paper246.jpg,dataset-resized/paper/paper349.jpg,2
+dataset-resized/paper/paper185.jpg,dataset-resized/paper/paper390.jpg,2
+dataset-resized/paper/paper152.jpg,dataset-resized/paper/paper392.jpg,2
+dataset-resized/paper/paper2.jpg,dataset-resized/paper/paper40.jpg,2
+dataset-resized/paper/paper345.jpg,dataset-resized/paper/paper451.jpg,4
+dataset-resized/paper/paper459.jpg,dataset-resized/paper/paper466.jpg,2
+dataset-resized/paper/paper135.jpg,dataset-resized/paper/paper496.jpg,4
+dataset-resized/paper/paper314.jpg,dataset-resized/paper/paper53.jpg,2
+dataset-resized/paper/paper522.jpg,dataset-resized/paper/paper534.jpg,2
+dataset-resized/paper/paper123.jpg,dataset-resized/paper/paper547.jpg,4
+dataset-resized/paper/paper176.jpg,dataset-resized/paper/paper549.jpg,4
+dataset-resized/paper/paper457.jpg,dataset-resized/paper/paper553.jpg,4
+dataset-resized/paper/paper540.jpg,dataset-resized/paper/paper56.jpg,2
+dataset-resized/paper/paper68.jpg,dataset-resized/paper/paper74.jpg,4
+dataset-resized/paper/paper474.jpg,dataset-resized/paper/paper89.jpg,4
+dataset-resized/paper/paper147.jpg,dataset-resized/paper/paper99.jpg,2
+dataset-resized/metal/metal154.jpg,dataset-resized/plastic/plastic10.jpg,4
+dataset-resized/metal/metal159.jpg,dataset-resized/plastic/plastic11.jpg,2
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_170.jpg,dataset-resized/plastic/plastic131.jpg,4
+dataset-resized/glass/glass176.jpg,dataset-resized/plastic/plastic152.jpg,0
+dataset-resized/glass/glass389.jpg,dataset-resized/plastic/plastic332.jpg,0

@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.github/modernize/
+*.zip
+data/raw/
+field_photos/
+reports/results/campus/
+reports/results/cnn_runs/*/*.pt
+reports/results/continuations/*/*.pt

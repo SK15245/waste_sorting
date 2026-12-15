@@ -1,0 +1,712 @@
+﻿path,actual,predicted,probability,uncertain
+realwaste-main/RealWaste/Vegetation/Vegetation_198.jpg,vegetation,vegetation,0.98577,False
+realwaste-main/RealWaste/Paper/Paper_229.jpg,paper,paper,0.97245,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_47.jpg,miscellaneous trash,miscellaneous trash,0.91782,False
+realwaste-main/RealWaste/Glass/Glass_147.jpg,glass,glass,0.94751,False
+realwaste-main/RealWaste/Plastic/Plastic_667.jpg,plastic,plastic,0.99885,False
+realwaste-main/RealWaste/Food Organics/Food Organics_92.jpg,food organics,food organics,0.9796,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_36.jpg,textile trash,textile trash,0.99784,False
+realwaste-main/RealWaste/Metal/Metal_334.jpg,metal,metal,0.83341,False
+realwaste-main/RealWaste/Metal/Metal_501.jpg,metal,metal,0.98001,False
+realwaste-main/RealWaste/Metal/Metal_293.jpg,metal,metal,0.97991,False
+realwaste-main/RealWaste/Plastic/Plastic_731.jpg,plastic,plastic,0.93625,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_432.jpg,miscellaneous trash,miscellaneous trash,0.99738,False
+realwaste-main/RealWaste/Paper/Paper_271.jpg,paper,paper,0.94165,False
+realwaste-main/RealWaste/Paper/Paper_486.jpg,paper,paper,0.99324,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_313.jpg,miscellaneous trash,miscellaneous trash,0.95222,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_189.jpg,textile trash,textile trash,0.98628,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_220.jpg,textile trash,textile trash,0.99683,False
+realwaste-main/RealWaste/Paper/Paper_21.jpg,paper,paper,0.99974,False
+realwaste-main/RealWaste/Plastic/Plastic_518.jpg,plastic,plastic,0.99769,False
+realwaste-main/RealWaste/Metal/Metal_775.jpg,metal,metal,0.98781,False
+realwaste-main/RealWaste/Cardboard/Cardboard_268.jpg,cardboard,cardboard,0.97539,False
+realwaste-main/RealWaste/Vegetation/Vegetation_91.jpg,vegetation,vegetation,0.99885,False
+realwaste-main/RealWaste/Vegetation/Vegetation_36.jpg,vegetation,vegetation,0.99805,False
+realwaste-main/RealWaste/Plastic/Plastic_407.jpg,plastic,plastic,0.65376,False
+realwaste-main/RealWaste/Plastic/Plastic_906.jpg,plastic,plastic,0.91736,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_119.jpg,textile trash,textile trash,0.98228,False
+realwaste-main/RealWaste/Metal/Metal_407.jpg,metal,metal,0.99825,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_372.jpg,miscellaneous trash,vegetation,0.83198,False
+realwaste-main/RealWaste/Food Organics/Food Organics_409.jpg,food organics,food organics,0.99613,False
+realwaste-main/RealWaste/Metal/Metal_630.jpg,metal,metal,0.99356,False
+realwaste-main/RealWaste/Metal/Metal_123.jpg,metal,metal,0.99944,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_224.jpg,miscellaneous trash,miscellaneous trash,0.99336,False
+realwaste-main/RealWaste/Vegetation/Vegetation_431.jpg,vegetation,vegetation,0.99525,False
+realwaste-main/RealWaste/Food Organics/Food Organics_129.jpg,food organics,food organics,0.97548,False
+realwaste-main/RealWaste/Plastic/Plastic_590.jpg,plastic,plastic,0.99579,False
+realwaste-main/RealWaste/Food Organics/Food Organics_106.jpg,food organics,food organics,0.46071,False
+realwaste-main/RealWaste/Plastic/Plastic_703.jpg,plastic,plastic,0.99878,False
+realwaste-main/RealWaste/Metal/Metal_355.jpg,metal,metal,0.99584,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_231.jpg,miscellaneous trash,miscellaneous trash,0.82291,False
+realwaste-main/RealWaste/Food Organics/Food Organics_315.jpg,food organics,food organics,0.98923,False
+realwaste-main/RealWaste/Glass/Glass_316.jpg,glass,plastic,0.58262,False
+realwaste-main/RealWaste/Cardboard/Cardboard_270.jpg,cardboard,cardboard,0.99252,False
+realwaste-main/RealWaste/Glass/Glass_44.jpg,glass,plastic,0.68571,False
+realwaste-main/RealWaste/Cardboard/Cardboard_431.jpg,cardboard,cardboard,0.58611,False
+realwaste-main/RealWaste/Paper/Paper_390.jpg,paper,paper,0.99593,False
+realwaste-main/RealWaste/Cardboard/Cardboard_50.jpg,cardboard,cardboard,0.99996,False
+realwaste-main/RealWaste/Food Organics/Food Organics_27.jpg,food organics,food organics,0.99857,False
+realwaste-main/RealWaste/Glass/Glass_2.jpg,glass,glass,0.95134,False
+realwaste-main/RealWaste/Plastic/Plastic_292.jpg,plastic,plastic,0.73768,False
+realwaste-main/RealWaste/Cardboard/Cardboard_42.jpg,cardboard,cardboard,0.99745,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_148.jpg,miscellaneous trash,miscellaneous trash,0.96177,False
+realwaste-main/RealWaste/Glass/Glass_382.jpg,glass,plastic,0.63224,False
+realwaste-main/RealWaste/Food Organics/Food Organics_267.jpg,food organics,vegetation,0.54849,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_379.jpg,miscellaneous trash,miscellaneous trash,0.99662,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_95.jpg,textile trash,textile trash,0.93226,False
+realwaste-main/RealWaste/Plastic/Plastic_746.jpg,plastic,plastic,0.78737,False
+realwaste-main/RealWaste/Plastic/Plastic_604.jpg,plastic,plastic,0.45959,False
+realwaste-main/RealWaste/Vegetation/Vegetation_217.jpg,vegetation,vegetation,0.96973,False
+realwaste-main/RealWaste/Plastic/Plastic_466.jpg,plastic,plastic,0.98326,False
+realwaste-main/RealWaste/Metal/Metal_739.jpg,metal,metal,0.99833,False
+realwaste-main/RealWaste/Food Organics/Food Organics_165.jpg,food organics,food organics,0.99679,False
+realwaste-main/RealWaste/Metal/Metal_290.jpg,metal,metal,0.99922,False
+realwaste-main/RealWaste/Plastic/Plastic_541.jpg,plastic,plastic,0.99939,False
+realwaste-main/RealWaste/Plastic/Plastic_147.jpg,plastic,metal,0.60637,False
+realwaste-main/RealWaste/Food Organics/Food Organics_213.jpg,food organics,food organics,0.6307,False
+realwaste-main/RealWaste/Cardboard/Cardboard_340.jpg,cardboard,cardboard,0.95163,False
+realwaste-main/RealWaste/Glass/Glass_21.jpg,glass,glass,0.99371,False
+realwaste-main/RealWaste/Plastic/Plastic_818.jpg,plastic,plastic,0.99047,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_77.jpg,miscellaneous trash,miscellaneous trash,0.54338,False
+realwaste-main/RealWaste/Plastic/Plastic_132.jpg,plastic,plastic,0.98585,False
+realwaste-main/RealWaste/Metal/Metal_518.jpg,metal,metal,0.99891,False
+realwaste-main/RealWaste/Plastic/Plastic_158.jpg,plastic,plastic,0.70468,False
+realwaste-main/RealWaste/Paper/Paper_69.jpg,paper,paper,0.99341,False
+realwaste-main/RealWaste/Plastic/Plastic_616.jpg,plastic,plastic,0.99318,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_255.jpg,textile trash,textile trash,0.9308,False
+realwaste-main/RealWaste/Paper/Paper_95.jpg,paper,paper,0.96322,False
+realwaste-main/RealWaste/Plastic/Plastic_800.jpg,plastic,plastic,0.47942,False
+realwaste-main/RealWaste/Paper/Paper_314.jpg,paper,paper,0.74593,False
+realwaste-main/RealWaste/Plastic/Plastic_639.jpg,plastic,plastic,0.55065,False
+realwaste-main/RealWaste/Vegetation/Vegetation_362.jpg,vegetation,vegetation,0.99424,False
+realwaste-main/RealWaste/Food Organics/Food Organics_177.jpg,food organics,food organics,0.98141,False
+realwaste-main/RealWaste/Paper/Paper_184.jpg,paper,cardboard,0.62608,False
+realwaste-main/RealWaste/Metal/Metal_1.jpg,metal,metal,0.9981,False
+realwaste-main/RealWaste/Cardboard/Cardboard_123.jpg,cardboard,paper,0.63922,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_460.jpg,miscellaneous trash,miscellaneous trash,0.86627,False
+realwaste-main/RealWaste/Plastic/Plastic_379.jpg,plastic,plastic,0.99863,False
+realwaste-main/RealWaste/Cardboard/Cardboard_405.jpg,cardboard,cardboard,0.99862,False
+realwaste-main/RealWaste/Glass/Glass_106.jpg,glass,glass,0.98556,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_281.jpg,miscellaneous trash,miscellaneous trash,0.78659,False
+realwaste-main/RealWaste/Paper/Paper_272.jpg,paper,paper,0.99701,False
+realwaste-main/RealWaste/Plastic/Plastic_761.jpg,plastic,cardboard,0.39252,True
+realwaste-main/RealWaste/Metal/Metal_45.jpg,metal,metal,0.99959,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_252.jpg,textile trash,textile trash,0.95977,False
+realwaste-main/RealWaste/Metal/Metal_397.jpg,metal,metal,0.80489,False
+realwaste-main/RealWaste/Plastic/Plastic_536.jpg,plastic,plastic,0.9896,False
+realwaste-main/RealWaste/Food Organics/Food Organics_367.jpg,food organics,food organics,0.99393,False
+realwaste-main/RealWaste/Metal/Metal_288.jpg,metal,metal,0.45331,False
+realwaste-main/RealWaste/Cardboard/Cardboard_166.jpg,cardboard,cardboard,0.68142,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_402.jpg,miscellaneous trash,miscellaneous trash,0.9593,False
+realwaste-main/RealWaste/Paper/Paper_305.jpg,paper,paper,0.87765,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_272.jpg,miscellaneous trash,plastic,0.9587,False
+realwaste-main/RealWaste/Plastic/Plastic_419.jpg,plastic,plastic,0.99442,False
+realwaste-main/RealWaste/Plastic/Plastic_213.jpg,plastic,plastic,0.66864,False
+realwaste-main/RealWaste/Food Organics/Food Organics_363.jpg,food organics,food organics,0.97541,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_294.jpg,textile trash,textile trash,0.99996,False
+realwaste-main/RealWaste/Glass/Glass_47.jpg,glass,glass,0.55614,False
+realwaste-main/RealWaste/Cardboard/Cardboard_460.jpg,cardboard,cardboard,0.99181,False
+realwaste-main/RealWaste/Metal/Metal_333.jpg,metal,metal,0.98313,False
+realwaste-main/RealWaste/Glass/Glass_344.jpg,glass,glass,0.98425,False
+realwaste-main/RealWaste/Paper/Paper_321.jpg,paper,paper,0.60828,False
+realwaste-main/RealWaste/Paper/Paper_85.jpg,paper,paper,0.99627,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_194.jpg,miscellaneous trash,miscellaneous trash,0.98825,False
+realwaste-main/RealWaste/Food Organics/Food Organics_282.jpg,food organics,food organics,0.83529,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_476.jpg,miscellaneous trash,miscellaneous trash,0.91624,False
+realwaste-main/RealWaste/Metal/Metal_292.jpg,metal,metal,0.97101,False
+realwaste-main/RealWaste/Paper/Paper_173.jpg,paper,textile trash,0.99321,False
+realwaste-main/RealWaste/Paper/Paper_418.jpg,paper,paper,0.99838,False
+realwaste-main/RealWaste/Paper/Paper_115.jpg,paper,paper,0.60634,False
+realwaste-main/RealWaste/Plastic/Plastic_172.jpg,plastic,plastic,0.8431,False
+realwaste-main/RealWaste/Plastic/Plastic_41.jpg,plastic,metal,0.65979,False
+realwaste-main/RealWaste/Cardboard/Cardboard_263.jpg,cardboard,cardboard,0.98454,False
+realwaste-main/RealWaste/Glass/Glass_232.jpg,glass,glass,0.99669,False
+realwaste-main/RealWaste/Metal/Metal_147.jpg,metal,metal,0.82037,False
+realwaste-main/RealWaste/Cardboard/Cardboard_187.jpg,cardboard,cardboard,0.57485,False
+realwaste-main/RealWaste/Plastic/Plastic_151.jpg,plastic,plastic,0.50068,False
+realwaste-main/RealWaste/Paper/Paper_375.jpg,paper,paper,0.99337,False
+realwaste-main/RealWaste/Vegetation/Vegetation_192.jpg,vegetation,vegetation,0.99809,False
+realwaste-main/RealWaste/Plastic/Plastic_123.jpg,plastic,plastic,0.82536,False
+realwaste-main/RealWaste/Glass/Glass_213.jpg,glass,glass,0.99749,False
+realwaste-main/RealWaste/Metal/Metal_52.jpg,metal,metal,0.97233,False
+realwaste-main/RealWaste/Plastic/Plastic_776.jpg,plastic,plastic,0.3737,True
+realwaste-main/RealWaste/Metal/Metal_526.jpg,metal,metal,0.73985,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_55.jpg,miscellaneous trash,miscellaneous trash,0.99999,False
+realwaste-main/RealWaste/Glass/Glass_157.jpg,glass,glass,0.99563,False
+realwaste-main/RealWaste/Food Organics/Food Organics_69.jpg,food organics,food organics,0.84258,False
+realwaste-main/RealWaste/Vegetation/Vegetation_206.jpg,vegetation,vegetation,0.502,False
+realwaste-main/RealWaste/Cardboard/Cardboard_457.jpg,cardboard,cardboard,0.99176,False
+realwaste-main/RealWaste/Glass/Glass_294.jpg,glass,glass,0.86845,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_106.jpg,miscellaneous trash,miscellaneous trash,0.91158,False
+realwaste-main/RealWaste/Metal/Metal_586.jpg,metal,metal,0.98307,False
+realwaste-main/RealWaste/Metal/Metal_229.jpg,metal,metal,0.69498,False
+realwaste-main/RealWaste/Cardboard/Cardboard_376.jpg,cardboard,cardboard,0.98308,False
+realwaste-main/RealWaste/Glass/Glass_130.jpg,glass,paper,0.46254,False
+realwaste-main/RealWaste/Glass/Glass_351.jpg,glass,glass,0.98374,False
+realwaste-main/RealWaste/Cardboard/Cardboard_371.jpg,cardboard,cardboard,0.98359,False
+realwaste-main/RealWaste/Cardboard/Cardboard_68.jpg,cardboard,cardboard,0.9978,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_271.jpg,miscellaneous trash,plastic,0.67891,False
+realwaste-main/RealWaste/Paper/Paper_176.jpg,paper,paper,0.73393,False
+realwaste-main/RealWaste/Paper/Paper_353.jpg,paper,paper,0.99953,False
+realwaste-main/RealWaste/Glass/Glass_114.jpg,glass,glass,0.94412,False
+realwaste-main/RealWaste/Metal/Metal_624.jpg,metal,metal,0.9724,False
+realwaste-main/RealWaste/Glass/Glass_142.jpg,glass,glass,0.57664,False
+realwaste-main/RealWaste/Plastic/Plastic_114.jpg,plastic,plastic,0.9888,False
+realwaste-main/RealWaste/Cardboard/Cardboard_390.jpg,cardboard,cardboard,0.98092,False
+realwaste-main/RealWaste/Vegetation/Vegetation_135.jpg,vegetation,vegetation,0.99088,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_308.jpg,textile trash,textile trash,0.96042,False
+realwaste-main/RealWaste/Plastic/Plastic_138.jpg,plastic,plastic,0.84056,False
+realwaste-main/RealWaste/Metal/Metal_187.jpg,metal,metal,0.97589,False
+realwaste-main/RealWaste/Metal/Metal_622.jpg,metal,metal,0.9428,False
+realwaste-main/RealWaste/Glass/Glass_252.jpg,glass,glass,0.98019,False
+realwaste-main/RealWaste/Metal/Metal_787.jpg,metal,metal,0.97473,False
+realwaste-main/RealWaste/Metal/Metal_96.jpg,metal,metal,0.99143,False
+realwaste-main/RealWaste/Paper/Paper_303.jpg,paper,paper,0.99516,False
+realwaste-main/RealWaste/Vegetation/Vegetation_155.jpg,vegetation,vegetation,0.99935,False
+realwaste-main/RealWaste/Food Organics/Food Organics_405.jpg,food organics,food organics,0.98857,False
+realwaste-main/RealWaste/Cardboard/Cardboard_105.jpg,cardboard,textile trash,0.95498,False
+realwaste-main/RealWaste/Plastic/Plastic_248.jpg,plastic,plastic,0.90023,False
+realwaste-main/RealWaste/Cardboard/Cardboard_386.jpg,cardboard,cardboard,0.9997,False
+realwaste-main/RealWaste/Cardboard/Cardboard_327.jpg,cardboard,cardboard,0.97332,False
+realwaste-main/RealWaste/Paper/Paper_14.jpg,paper,paper,0.99874,False
+realwaste-main/RealWaste/Glass/Glass_36.jpg,glass,metal,0.53131,False
+realwaste-main/RealWaste/Paper/Paper_145.jpg,paper,paper,0.52404,False
+realwaste-main/RealWaste/Paper/Paper_77.jpg,paper,paper,0.99988,False
+realwaste-main/RealWaste/Vegetation/Vegetation_262.jpg,vegetation,vegetation,0.94122,False
+realwaste-main/RealWaste/Paper/Paper_306.jpg,paper,textile trash,0.70098,False
+realwaste-main/RealWaste/Plastic/Plastic_247.jpg,plastic,plastic,0.77574,False
+realwaste-main/RealWaste/Food Organics/Food Organics_33.jpg,food organics,food organics,0.94094,False
+realwaste-main/RealWaste/Metal/Metal_33.jpg,metal,metal,0.73124,False
+realwaste-main/RealWaste/Cardboard/Cardboard_139.jpg,cardboard,cardboard,0.97522,False
+realwaste-main/RealWaste/Metal/Metal_136.jpg,metal,metal,0.99855,False
+realwaste-main/RealWaste/Plastic/Plastic_395.jpg,plastic,plastic,0.86782,False
+realwaste-main/RealWaste/Vegetation/Vegetation_22.jpg,vegetation,vegetation,0.99936,False
+realwaste-main/RealWaste/Food Organics/Food Organics_44.jpg,food organics,food organics,0.84449,False
+realwaste-main/RealWaste/Vegetation/Vegetation_170.jpg,vegetation,vegetation,0.99365,False
+realwaste-main/RealWaste/Glass/Glass_367.jpg,glass,glass,0.74224,False
+realwaste-main/RealWaste/Metal/Metal_404.jpg,metal,metal,0.99911,False
+realwaste-main/RealWaste/Metal/Metal_240.jpg,metal,metal,0.52534,False
+realwaste-main/RealWaste/Plastic/Plastic_11.jpg,plastic,plastic,0.9136,False
+realwaste-main/RealWaste/Glass/Glass_62.jpg,glass,glass,0.80217,False
+realwaste-main/RealWaste/Metal/Metal_86.jpg,metal,metal,0.99546,False
+realwaste-main/RealWaste/Paper/Paper_316.jpg,paper,paper,0.99514,False
+realwaste-main/RealWaste/Metal/Metal_671.jpg,metal,metal,0.9609,False
+realwaste-main/RealWaste/Glass/Glass_171.jpg,glass,glass,0.74363,False
+realwaste-main/RealWaste/Food Organics/Food Organics_268.jpg,food organics,food organics,0.99225,False
+realwaste-main/RealWaste/Metal/Metal_36.jpg,metal,metal,0.71529,False
+realwaste-main/RealWaste/Plastic/Plastic_521.jpg,plastic,plastic,0.80738,False
+realwaste-main/RealWaste/Cardboard/Cardboard_421.jpg,cardboard,cardboard,0.99149,False
+realwaste-main/RealWaste/Metal/Metal_489.jpg,metal,metal,0.98581,False
+realwaste-main/RealWaste/Vegetation/Vegetation_179.jpg,vegetation,vegetation,0.98989,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_317.jpg,miscellaneous trash,cardboard,0.46781,False
+realwaste-main/RealWaste/Cardboard/Cardboard_369.jpg,cardboard,cardboard,0.51631,False
+realwaste-main/RealWaste/Glass/Glass_98.jpg,glass,glass,0.99877,False
+realwaste-main/RealWaste/Glass/Glass_206.jpg,glass,glass,0.69284,False
+realwaste-main/RealWaste/Cardboard/Cardboard_83.jpg,cardboard,cardboard,0.69702,False
+realwaste-main/RealWaste/Food Organics/Food Organics_141.jpg,food organics,food organics,0.98465,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_28.jpg,textile trash,textile trash,0.99006,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_60.jpg,miscellaneous trash,miscellaneous trash,0.21038,True
+realwaste-main/RealWaste/Food Organics/Food Organics_285.jpg,food organics,food organics,0.99908,False
+realwaste-main/RealWaste/Vegetation/Vegetation_341.jpg,vegetation,vegetation,0.9972,False
+realwaste-main/RealWaste/Metal/Metal_95.jpg,metal,metal,0.99952,False
+realwaste-main/RealWaste/Plastic/Plastic_567.jpg,plastic,plastic,0.64357,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_385.jpg,miscellaneous trash,food organics,0.38101,True
+realwaste-main/RealWaste/Metal/Metal_174.jpg,metal,metal,0.92646,False
+realwaste-main/RealWaste/Plastic/Plastic_237.jpg,plastic,plastic,0.91167,False
+realwaste-main/RealWaste/Cardboard/Cardboard_100.jpg,cardboard,cardboard,0.97667,False
+realwaste-main/RealWaste/Plastic/Plastic_354.jpg,plastic,plastic,0.76341,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_195.jpg,textile trash,textile trash,0.96897,False
+realwaste-main/RealWaste/Paper/Paper_354.jpg,paper,paper,0.99968,False
+realwaste-main/RealWaste/Glass/Glass_184.jpg,glass,glass,0.94533,False
+realwaste-main/RealWaste/Paper/Paper_179.jpg,paper,paper,0.9995,False
+realwaste-main/RealWaste/Metal/Metal_220.jpg,metal,metal,0.94641,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_72.jpg,miscellaneous trash,miscellaneous trash,0.80442,False
+realwaste-main/RealWaste/Cardboard/Cardboard_415.jpg,cardboard,cardboard,0.9953,False
+realwaste-main/RealWaste/Glass/Glass_241.jpg,glass,plastic,0.4839,False
+realwaste-main/RealWaste/Food Organics/Food Organics_212.jpg,food organics,food organics,0.99808,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_77.jpg,textile trash,textile trash,0.88114,False
+realwaste-main/RealWaste/Metal/Metal_635.jpg,metal,metal,0.99727,False
+realwaste-main/RealWaste/Glass/Glass_65.jpg,glass,glass,0.98916,False
+realwaste-main/RealWaste/Vegetation/Vegetation_367.jpg,vegetation,vegetation,0.96695,False
+realwaste-main/RealWaste/Food Organics/Food Organics_108.jpg,food organics,food organics,0.87062,False
+realwaste-main/RealWaste/Food Organics/Food Organics_316.jpg,food organics,food organics,0.91758,False
+realwaste-main/RealWaste/Paper/Paper_356.jpg,paper,paper,0.98464,False
+realwaste-main/RealWaste/Metal/Metal_384.jpg,metal,metal,0.99827,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_183.jpg,miscellaneous trash,textile trash,0.68332,False
+realwaste-main/RealWaste/Cardboard/Cardboard_87.jpg,cardboard,cardboard,0.99256,False
+realwaste-main/RealWaste/Plastic/Plastic_513.jpg,plastic,plastic,0.78458,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_474.jpg,miscellaneous trash,miscellaneous trash,0.9969,False
+realwaste-main/RealWaste/Metal/Metal_736.jpg,metal,metal,0.5983,False
+realwaste-main/RealWaste/Paper/Paper_469.jpg,paper,paper,0.99813,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_78.jpg,textile trash,miscellaneous trash,0.81329,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_236.jpg,textile trash,metal,0.46052,False
+realwaste-main/RealWaste/Plastic/Plastic_127.jpg,plastic,plastic,0.98352,False
+realwaste-main/RealWaste/Paper/Paper_144.jpg,paper,cardboard,0.54751,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_10.jpg,textile trash,textile trash,0.98336,False
+realwaste-main/RealWaste/Glass/Glass_237.jpg,glass,glass,0.78671,False
+realwaste-main/RealWaste/Vegetation/Vegetation_357.jpg,vegetation,vegetation,0.99934,False
+realwaste-main/RealWaste/Vegetation/Vegetation_171.jpg,vegetation,vegetation,0.99924,False
+realwaste-main/RealWaste/Glass/Glass_103.jpg,glass,glass,0.98401,False
+realwaste-main/RealWaste/Metal/Metal_243.jpg,metal,metal,0.98686,False
+realwaste-main/RealWaste/Plastic/Plastic_397.jpg,plastic,plastic,0.9752,False
+realwaste-main/RealWaste/Cardboard/Cardboard_305.jpg,cardboard,cardboard,0.86647,False
+realwaste-main/RealWaste/Metal/Metal_106.jpg,metal,metal,0.97179,False
+realwaste-main/RealWaste/Vegetation/Vegetation_149.jpg,vegetation,vegetation,0.99841,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_82.jpg,textile trash,textile trash,0.83431,False
+realwaste-main/RealWaste/Vegetation/Vegetation_218.jpg,vegetation,vegetation,0.91365,False
+realwaste-main/RealWaste/Paper/Paper_295.jpg,paper,paper,0.78854,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_124.jpg,textile trash,textile trash,0.9154,False
+realwaste-main/RealWaste/Cardboard/Cardboard_454.jpg,cardboard,cardboard,0.99985,False
+realwaste-main/RealWaste/Plastic/Plastic_527.jpg,plastic,plastic,0.99694,False
+realwaste-main/RealWaste/Vegetation/Vegetation_44.jpg,vegetation,vegetation,0.98583,False
+realwaste-main/RealWaste/Plastic/Plastic_45.jpg,plastic,plastic,0.99144,False
+realwaste-main/RealWaste/Vegetation/Vegetation_323.jpg,vegetation,vegetation,0.97862,False
+realwaste-main/RealWaste/Metal/Metal_479.jpg,metal,metal,0.9941,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_51.jpg,textile trash,textile trash,0.99996,False
+realwaste-main/RealWaste/Plastic/Plastic_490.jpg,plastic,plastic,0.48925,False
+realwaste-main/RealWaste/Vegetation/Vegetation_407.jpg,vegetation,vegetation,0.99964,False
+realwaste-main/RealWaste/Plastic/Plastic_474.jpg,plastic,plastic,0.98992,False
+realwaste-main/RealWaste/Metal/Metal_194.jpg,metal,metal,0.99228,False
+realwaste-main/RealWaste/Food Organics/Food Organics_7.jpg,food organics,food organics,0.95633,False
+realwaste-main/RealWaste/Metal/Metal_353.jpg,metal,metal,0.99844,False
+realwaste-main/RealWaste/Glass/Glass_22.jpg,glass,glass,0.90865,False
+realwaste-main/RealWaste/Vegetation/Vegetation_133.jpg,vegetation,vegetation,0.99886,False
+realwaste-main/RealWaste/Plastic/Plastic_754.jpg,plastic,plastic,0.99392,False
+realwaste-main/RealWaste/Cardboard/Cardboard_243.jpg,cardboard,cardboard,0.79769,False
+realwaste-main/RealWaste/Glass/Glass_391.jpg,glass,glass,0.92972,False
+realwaste-main/RealWaste/Plastic/Plastic_572.jpg,plastic,plastic,0.99943,False
+realwaste-main/RealWaste/Metal/Metal_600.jpg,metal,metal,0.99814,False
+realwaste-main/RealWaste/Paper/Paper_3.jpg,paper,paper,0.99904,False
+realwaste-main/RealWaste/Paper/Paper_451.jpg,paper,paper,0.75822,False
+realwaste-main/RealWaste/Plastic/Plastic_750.jpg,plastic,miscellaneous trash,0.65965,False
+realwaste-main/RealWaste/Vegetation/Vegetation_282.jpg,vegetation,vegetation,0.98818,False
+realwaste-main/RealWaste/Food Organics/Food Organics_17.jpg,food organics,food organics,0.85796,False
+realwaste-main/RealWaste/Paper/Paper_19.jpg,paper,paper,0.99999,False
+realwaste-main/RealWaste/Food Organics/Food Organics_139.jpg,food organics,food organics,0.99127,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_54.jpg,miscellaneous trash,miscellaneous trash,0.99942,False
+realwaste-main/RealWaste/Cardboard/Cardboard_400.jpg,cardboard,cardboard,0.9278,False
+realwaste-main/RealWaste/Glass/Glass_29.jpg,glass,glass,0.97259,False
+realwaste-main/RealWaste/Paper/Paper_331.jpg,paper,paper,0.96896,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_393.jpg,miscellaneous trash,miscellaneous trash,0.99822,False
+realwaste-main/RealWaste/Metal/Metal_637.jpg,metal,metal,0.99973,False
+realwaste-main/RealWaste/Vegetation/Vegetation_115.jpg,vegetation,vegetation,0.99917,False
+realwaste-main/RealWaste/Metal/Metal_510.jpg,metal,metal,0.98976,False
+realwaste-main/RealWaste/Glass/Glass_285.jpg,glass,glass,0.9981,False
+realwaste-main/RealWaste/Food Organics/Food Organics_115.jpg,food organics,food organics,0.96684,False
+realwaste-main/RealWaste/Plastic/Plastic_632.jpg,plastic,plastic,0.84315,False
+realwaste-main/RealWaste/Metal/Metal_125.jpg,metal,metal,0.99753,False
+realwaste-main/RealWaste/Plastic/Plastic_460.jpg,plastic,plastic,0.97375,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_160.jpg,textile trash,textile trash,0.99904,False
+realwaste-main/RealWaste/Plastic/Plastic_27.jpg,plastic,plastic,0.99631,False
+realwaste-main/RealWaste/Food Organics/Food Organics_98.jpg,food organics,food organics,0.95444,False
+realwaste-main/RealWaste/Vegetation/Vegetation_400.jpg,vegetation,vegetation,0.99485,False
+realwaste-main/RealWaste/Metal/Metal_70.jpg,metal,metal,0.99284,False
+realwaste-main/RealWaste/Metal/Metal_704.jpg,metal,metal,0.96508,False
+realwaste-main/RealWaste/Metal/Metal_347.jpg,metal,metal,0.99377,False
+realwaste-main/RealWaste/Metal/Metal_144.jpg,metal,plastic,0.37659,True
+realwaste-main/RealWaste/Food Organics/Food Organics_390.jpg,food organics,food organics,0.98993,False
+realwaste-main/RealWaste/Plastic/Plastic_756.jpg,plastic,miscellaneous trash,0.49316,False
+realwaste-main/RealWaste/Metal/Metal_84.jpg,metal,metal,0.99086,False
+realwaste-main/RealWaste/Vegetation/Vegetation_212.jpg,vegetation,vegetation,0.8584,False
+realwaste-main/RealWaste/Glass/Glass_304.jpg,glass,glass,0.99811,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_96.jpg,textile trash,textile trash,0.80583,False
+realwaste-main/RealWaste/Plastic/Plastic_557.jpg,plastic,plastic,0.99312,False
+realwaste-main/RealWaste/Plastic/Plastic_819.jpg,plastic,plastic,0.99727,False
+realwaste-main/RealWaste/Plastic/Plastic_294.jpg,plastic,plastic,0.98947,False
+realwaste-main/RealWaste/Plastic/Plastic_878.jpg,plastic,plastic,0.96941,False
+realwaste-main/RealWaste/Vegetation/Vegetation_406.jpg,vegetation,vegetation,0.99956,False
+realwaste-main/RealWaste/Vegetation/Vegetation_265.jpg,vegetation,vegetation,0.99697,False
+realwaste-main/RealWaste/Metal/Metal_639.jpg,metal,metal,0.99076,False
+realwaste-main/RealWaste/Metal/Metal_576.jpg,metal,metal,0.97633,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_139.jpg,textile trash,textile trash,0.99968,False
+realwaste-main/RealWaste/Food Organics/Food Organics_276.jpg,food organics,food organics,0.813,False
+realwaste-main/RealWaste/Glass/Glass_145.jpg,glass,glass,0.99381,False
+realwaste-main/RealWaste/Paper/Paper_454.jpg,paper,paper,0.99691,False
+realwaste-main/RealWaste/Food Organics/Food Organics_72.jpg,food organics,food organics,0.98764,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_185.jpg,miscellaneous trash,textile trash,0.99242,False
+realwaste-main/RealWaste/Metal/Metal_441.jpg,metal,metal,0.97918,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_21.jpg,textile trash,textile trash,0.98477,False
+realwaste-main/RealWaste/Glass/Glass_93.jpg,glass,glass,0.99786,False
+realwaste-main/RealWaste/Metal/Metal_548.jpg,metal,metal,0.99159,False
+realwaste-main/RealWaste/Plastic/Plastic_748.jpg,plastic,miscellaneous trash,0.76369,False
+realwaste-main/RealWaste/Plastic/Plastic_556.jpg,plastic,plastic,0.99718,False
+realwaste-main/RealWaste/Vegetation/Vegetation_340.jpg,vegetation,vegetation,0.99791,False
+realwaste-main/RealWaste/Paper/Paper_428.jpg,paper,paper,0.97425,False
+realwaste-main/RealWaste/Plastic/Plastic_555.jpg,plastic,plastic,0.9865,False
+realwaste-main/RealWaste/Glass/Glass_56.jpg,glass,glass,0.93098,False
+realwaste-main/RealWaste/Plastic/Plastic_66.jpg,plastic,metal,0.6662,False
+realwaste-main/RealWaste/Vegetation/Vegetation_65.jpg,vegetation,food organics,0.77784,False
+realwaste-main/RealWaste/Cardboard/Cardboard_136.jpg,cardboard,cardboard,0.56521,False
+realwaste-main/RealWaste/Metal/Metal_527.jpg,metal,metal,0.99912,False
+realwaste-main/RealWaste/Metal/Metal_391.jpg,metal,metal,0.99975,False
+realwaste-main/RealWaste/Glass/Glass_118.jpg,glass,glass,0.96699,False
+realwaste-main/RealWaste/Paper/Paper_311.jpg,paper,paper,0.99891,False
+realwaste-main/RealWaste/Plastic/Plastic_176.jpg,plastic,plastic,0.99384,False
+realwaste-main/RealWaste/Metal/Metal_574.jpg,metal,metal,0.80711,False
+realwaste-main/RealWaste/Metal/Metal_371.jpg,metal,metal,0.99678,False
+realwaste-main/RealWaste/Vegetation/Vegetation_96.jpg,vegetation,vegetation,0.99513,False
+realwaste-main/RealWaste/Food Organics/Food Organics_164.jpg,food organics,food organics,0.99317,False
+realwaste-main/RealWaste/Plastic/Plastic_77.jpg,plastic,miscellaneous trash,0.53099,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_44.jpg,miscellaneous trash,miscellaneous trash,0.88408,False
+realwaste-main/RealWaste/Paper/Paper_76.jpg,paper,paper,0.99692,False
+realwaste-main/RealWaste/Food Organics/Food Organics_295.jpg,food organics,food organics,0.99985,False
+realwaste-main/RealWaste/Plastic/Plastic_437.jpg,plastic,plastic,0.97916,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_223.jpg,miscellaneous trash,miscellaneous trash,0.55582,False
+realwaste-main/RealWaste/Food Organics/Food Organics_303.jpg,food organics,food organics,0.85256,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_209.jpg,textile trash,textile trash,0.57807,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_404.jpg,miscellaneous trash,miscellaneous trash,0.42899,True
+realwaste-main/RealWaste/Cardboard/Cardboard_194.jpg,cardboard,cardboard,0.99628,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_282.jpg,textile trash,textile trash,0.87104,False
+realwaste-main/RealWaste/Metal/Metal_606.jpg,metal,metal,0.96358,False
+realwaste-main/RealWaste/Cardboard/Cardboard_279.jpg,cardboard,cardboard,0.99861,False
+realwaste-main/RealWaste/Plastic/Plastic_288.jpg,plastic,metal,0.49496,False
+realwaste-main/RealWaste/Plastic/Plastic_113.jpg,plastic,plastic,0.97433,False
+realwaste-main/RealWaste/Metal/Metal_498.jpg,metal,metal,0.98787,False
+realwaste-main/RealWaste/Cardboard/Cardboard_174.jpg,cardboard,metal,0.34223,True
+realwaste-main/RealWaste/Cardboard/Cardboard_236.jpg,cardboard,cardboard,0.90897,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_326.jpg,miscellaneous trash,miscellaneous trash,0.99112,False
+realwaste-main/RealWaste/Plastic/Plastic_111.jpg,plastic,plastic,0.90482,False
+realwaste-main/RealWaste/Plastic/Plastic_743.jpg,plastic,glass,0.83036,False
+realwaste-main/RealWaste/Cardboard/Cardboard_147.jpg,cardboard,cardboard,0.81441,False
+realwaste-main/RealWaste/Plastic/Plastic_493.jpg,plastic,plastic,0.97387,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_209.jpg,miscellaneous trash,metal,0.42553,True
+realwaste-main/RealWaste/Metal/Metal_121.jpg,metal,metal,0.96227,False
+realwaste-main/RealWaste/Cardboard/Cardboard_438.jpg,cardboard,cardboard,0.80521,False
+realwaste-main/RealWaste/Paper/Paper_231.jpg,paper,paper,0.89812,False
+realwaste-main/RealWaste/Metal/Metal_117.jpg,metal,metal,0.99616,False
+realwaste-main/RealWaste/Cardboard/Cardboard_178.jpg,cardboard,cardboard,0.82057,False
+realwaste-main/RealWaste/Glass/Glass_288.jpg,glass,glass,0.99271,False
+realwaste-main/RealWaste/Paper/Paper_104.jpg,paper,paper,0.99162,False
+realwaste-main/RealWaste/Paper/Paper_106.jpg,paper,paper,0.99305,False
+realwaste-main/RealWaste/Metal/Metal_90.jpg,metal,metal,0.99899,False
+realwaste-main/RealWaste/Paper/Paper_48.jpg,paper,paper,0.99742,False
+realwaste-main/RealWaste/Vegetation/Vegetation_94.jpg,vegetation,vegetation,0.99522,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_214.jpg,miscellaneous trash,plastic,0.58098,False
+realwaste-main/RealWaste/Food Organics/Food Organics_114.jpg,food organics,food organics,0.94394,False
+realwaste-main/RealWaste/Plastic/Plastic_137.jpg,plastic,plastic,0.96252,False
+realwaste-main/RealWaste/Cardboard/Cardboard_108.jpg,cardboard,cardboard,0.99563,False
+realwaste-main/RealWaste/Plastic/Plastic_767.jpg,plastic,food organics,0.88975,False
+realwaste-main/RealWaste/Cardboard/Cardboard_172.jpg,cardboard,cardboard,0.34924,True
+realwaste-main/RealWaste/Textile Trash/Textile Trash_46.jpg,textile trash,textile trash,0.978,False
+realwaste-main/RealWaste/Vegetation/Vegetation_112.jpg,vegetation,vegetation,0.98962,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_301.jpg,textile trash,textile trash,0.9995,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_285.jpg,textile trash,textile trash,0.9912,False
+realwaste-main/RealWaste/Metal/Metal_638.jpg,metal,metal,0.99911,False
+realwaste-main/RealWaste/Vegetation/Vegetation_139.jpg,vegetation,vegetation,0.95441,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_48.jpg,miscellaneous trash,miscellaneous trash,0.88626,False
+realwaste-main/RealWaste/Plastic/Plastic_544.jpg,plastic,plastic,0.99802,False
+realwaste-main/RealWaste/Vegetation/Vegetation_168.jpg,vegetation,vegetation,0.99233,False
+realwaste-main/RealWaste/Plastic/Plastic_235.jpg,plastic,plastic,0.92776,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_92.jpg,textile trash,textile trash,0.99936,False
+realwaste-main/RealWaste/Vegetation/Vegetation_5.jpg,vegetation,vegetation,0.99771,False
+realwaste-main/RealWaste/Cardboard/Cardboard_53.jpg,cardboard,cardboard,0.95363,False
+realwaste-main/RealWaste/Food Organics/Food Organics_91.jpg,food organics,food organics,0.96838,False
+realwaste-main/RealWaste/Glass/Glass_196.jpg,glass,glass,0.99173,False
+realwaste-main/RealWaste/Paper/Paper_318.jpg,paper,paper,0.99151,False
+realwaste-main/RealWaste/Vegetation/Vegetation_169.jpg,vegetation,vegetation,0.99925,False
+realwaste-main/RealWaste/Cardboard/Cardboard_261.jpg,cardboard,cardboard,0.90643,False
+realwaste-main/RealWaste/Metal/Metal_450.jpg,metal,metal,0.99882,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_6.jpg,miscellaneous trash,miscellaneous trash,0.97191,False
+realwaste-main/RealWaste/Plastic/Plastic_282.jpg,plastic,plastic,0.52425,False
+realwaste-main/RealWaste/Plastic/Plastic_852.jpg,plastic,plastic,0.99759,False
+realwaste-main/RealWaste/Metal/Metal_699.jpg,metal,metal,0.99968,False
+realwaste-main/RealWaste/Metal/Metal_560.jpg,metal,metal,0.47626,False
+realwaste-main/RealWaste/Plastic/Plastic_738.jpg,plastic,plastic,0.675,False
+realwaste-main/RealWaste/Metal/Metal_445.jpg,metal,metal,0.99985,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_227.jpg,miscellaneous trash,food organics,0.52522,False
+realwaste-main/RealWaste/Plastic/Plastic_174.jpg,plastic,plastic,0.95649,False
+realwaste-main/RealWaste/Metal/Metal_306.jpg,metal,metal,0.96729,False
+realwaste-main/RealWaste/Paper/Paper_42.jpg,paper,paper,0.99714,False
+realwaste-main/RealWaste/Paper/Paper_478.jpg,paper,paper,0.92687,False
+realwaste-main/RealWaste/Glass/Glass_169.jpg,glass,glass,0.97584,False
+realwaste-main/RealWaste/Plastic/Plastic_150.jpg,plastic,plastic,0.78165,False
+realwaste-main/RealWaste/Metal/Metal_659.jpg,metal,metal,0.98249,False
+realwaste-main/RealWaste/Metal/Metal_700.jpg,metal,metal,0.93125,False
+realwaste-main/RealWaste/Cardboard/Cardboard_210.jpg,cardboard,cardboard,0.64204,False
+realwaste-main/RealWaste/Metal/Metal_648.jpg,metal,metal,0.95127,False
+realwaste-main/RealWaste/Metal/Metal_183.jpg,metal,metal,0.91131,False
+realwaste-main/RealWaste/Metal/Metal_362.jpg,metal,plastic,0.53192,False
+realwaste-main/RealWaste/Food Organics/Food Organics_194.jpg,food organics,food organics,0.99149,False
+realwaste-main/RealWaste/Vegetation/Vegetation_98.jpg,vegetation,vegetation,0.99795,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_394.jpg,miscellaneous trash,miscellaneous trash,0.97798,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_256.jpg,textile trash,textile trash,0.97733,False
+realwaste-main/RealWaste/Glass/Glass_204.jpg,glass,glass,0.99068,False
+realwaste-main/RealWaste/Metal/Metal_109.jpg,metal,metal,0.99552,False
+realwaste-main/RealWaste/Vegetation/Vegetation_18.jpg,vegetation,vegetation,0.99328,False
+realwaste-main/RealWaste/Plastic/Plastic_529.jpg,plastic,plastic,0.97393,False
+realwaste-main/RealWaste/Glass/Glass_120.jpg,glass,glass,0.96299,False
+realwaste-main/RealWaste/Paper/Paper_373.jpg,paper,paper,0.9994,False
+realwaste-main/RealWaste/Cardboard/Cardboard_157.jpg,cardboard,cardboard,0.69062,False
+realwaste-main/RealWaste/Plastic/Plastic_108.jpg,plastic,plastic,0.9795,False
+realwaste-main/RealWaste/Cardboard/Cardboard_86.jpg,cardboard,cardboard,0.99285,False
+realwaste-main/RealWaste/Plastic/Plastic_689.jpg,plastic,plastic,0.98799,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_29.jpg,miscellaneous trash,miscellaneous trash,0.89476,False
+realwaste-main/RealWaste/Food Organics/Food Organics_174.jpg,food organics,food organics,0.99577,False
+realwaste-main/RealWaste/Metal/Metal_31.jpg,metal,plastic,0.86673,False
+realwaste-main/RealWaste/Metal/Metal_128.jpg,metal,metal,0.97599,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_91.jpg,textile trash,textile trash,0.99939,False
+realwaste-main/RealWaste/Plastic/Plastic_426.jpg,plastic,plastic,0.98771,False
+realwaste-main/RealWaste/Vegetation/Vegetation_308.jpg,vegetation,vegetation,0.98721,False
+realwaste-main/RealWaste/Cardboard/Cardboard_135.jpg,cardboard,cardboard,0.95438,False
+realwaste-main/RealWaste/Food Organics/Food Organics_184.jpg,food organics,food organics,0.99982,False
+realwaste-main/RealWaste/Vegetation/Vegetation_58.jpg,vegetation,vegetation,0.99937,False
+realwaste-main/RealWaste/Plastic/Plastic_584.jpg,plastic,plastic,0.99163,False
+realwaste-main/RealWaste/Cardboard/Cardboard_239.jpg,cardboard,cardboard,0.90806,False
+realwaste-main/RealWaste/Food Organics/Food Organics_214.jpg,food organics,food organics,0.99892,False
+realwaste-main/RealWaste/Metal/Metal_782.jpg,metal,metal,0.99478,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_422.jpg,miscellaneous trash,miscellaneous trash,0.68927,False
+realwaste-main/RealWaste/Plastic/Plastic_167.jpg,plastic,plastic,0.96913,False
+realwaste-main/RealWaste/Metal/Metal_732.jpg,metal,metal,0.93702,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_315.jpg,miscellaneous trash,miscellaneous trash,0.99439,False
+realwaste-main/RealWaste/Metal/Metal_335.jpg,metal,metal,0.98704,False
+realwaste-main/RealWaste/Food Organics/Food Organics_320.jpg,food organics,food organics,0.97354,False
+realwaste-main/RealWaste/Vegetation/Vegetation_163.jpg,vegetation,vegetation,0.87948,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_395.jpg,miscellaneous trash,miscellaneous trash,0.99531,False
+realwaste-main/RealWaste/Paper/Paper_268.jpg,paper,paper,0.63406,False
+realwaste-main/RealWaste/Metal/Metal_697.jpg,metal,metal,0.9992,False
+realwaste-main/RealWaste/Glass/Glass_53.jpg,glass,glass,0.98614,False
+realwaste-main/RealWaste/Plastic/Plastic_324.jpg,plastic,plastic,0.61689,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_428.jpg,miscellaneous trash,miscellaneous trash,0.99628,False
+realwaste-main/RealWaste/Food Organics/Food Organics_118.jpg,food organics,food organics,0.99388,False
+realwaste-main/RealWaste/Metal/Metal_459.jpg,metal,metal,0.88496,False
+realwaste-main/RealWaste/Plastic/Plastic_803.jpg,plastic,plastic,0.99753,False
+realwaste-main/RealWaste/Paper/Paper_399.jpg,paper,paper,0.99328,False
+realwaste-main/RealWaste/Paper/Paper_190.jpg,paper,paper,0.90469,False
+realwaste-main/RealWaste/Paper/Paper_117.jpg,paper,paper,0.991,False
+realwaste-main/RealWaste/Glass/Glass_299.jpg,glass,glass,0.90188,False
+realwaste-main/RealWaste/Paper/Paper_492.jpg,paper,paper,0.99638,False
+realwaste-main/RealWaste/Plastic/Plastic_284.jpg,plastic,plastic,0.99871,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_216.jpg,miscellaneous trash,miscellaneous trash,0.97245,False
+realwaste-main/RealWaste/Metal/Metal_178.jpg,metal,plastic,0.75373,False
+realwaste-main/RealWaste/Plastic/Plastic_895.jpg,plastic,plastic,0.86684,False
+realwaste-main/RealWaste/Paper/Paper_181.jpg,paper,paper,0.98681,False
+realwaste-main/RealWaste/Vegetation/Vegetation_244.jpg,vegetation,vegetation,0.99922,False
+realwaste-main/RealWaste/Plastic/Plastic_156.jpg,plastic,plastic,0.72562,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_443.jpg,miscellaneous trash,miscellaneous trash,0.9961,False
+realwaste-main/RealWaste/Glass/Glass_205.jpg,glass,glass,0.98329,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_76.jpg,miscellaneous trash,miscellaneous trash,0.82478,False
+realwaste-main/RealWaste/Plastic/Plastic_524.jpg,plastic,plastic,0.99886,False
+realwaste-main/RealWaste/Food Organics/Food Organics_105.jpg,food organics,plastic,0.35656,True
+realwaste-main/RealWaste/Metal/Metal_5.jpg,metal,metal,0.45503,False
+realwaste-main/RealWaste/Cardboard/Cardboard_341.jpg,cardboard,cardboard,0.79239,False
+realwaste-main/RealWaste/Paper/Paper_347.jpg,paper,paper,0.99811,False
+realwaste-main/RealWaste/Metal/Metal_152.jpg,metal,metal,0.97307,False
+realwaste-main/RealWaste/Cardboard/Cardboard_423.jpg,cardboard,cardboard,0.98068,False
+realwaste-main/RealWaste/Plastic/Plastic_445.jpg,plastic,plastic,0.99966,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_165.jpg,miscellaneous trash,miscellaneous trash,0.86127,False
+realwaste-main/RealWaste/Plastic/Plastic_862.jpg,plastic,plastic,0.99272,False
+realwaste-main/RealWaste/Glass/Glass_319.jpg,glass,glass,0.99798,False
+realwaste-main/RealWaste/Vegetation/Vegetation_60.jpg,vegetation,vegetation,0.97372,False
+realwaste-main/RealWaste/Plastic/Plastic_494.jpg,plastic,plastic,0.9977,False
+realwaste-main/RealWaste/Plastic/Plastic_185.jpg,plastic,plastic,0.94663,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_199.jpg,miscellaneous trash,miscellaneous trash,0.96018,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_35.jpg,textile trash,food organics,0.3557,True
+realwaste-main/RealWaste/Metal/Metal_215.jpg,metal,metal,0.89839,False
+realwaste-main/RealWaste/Cardboard/Cardboard_375.jpg,cardboard,cardboard,0.99706,False
+realwaste-main/RealWaste/Cardboard/Cardboard_226.jpg,cardboard,cardboard,0.98055,False
+realwaste-main/RealWaste/Glass/Glass_25.jpg,glass,glass,0.54695,False
+realwaste-main/RealWaste/Glass/Glass_137.jpg,glass,glass,0.99708,False
+realwaste-main/RealWaste/Vegetation/Vegetation_261.jpg,vegetation,vegetation,0.9708,False
+realwaste-main/RealWaste/Food Organics/Food Organics_262.jpg,food organics,food organics,0.78599,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_250.jpg,miscellaneous trash,miscellaneous trash,0.57525,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_351.jpg,miscellaneous trash,miscellaneous trash,0.78319,False
+realwaste-main/RealWaste/Plastic/Plastic_243.jpg,plastic,plastic,0.85233,False
+realwaste-main/RealWaste/Glass/Glass_380.jpg,glass,glass,0.99151,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_295.jpg,miscellaneous trash,miscellaneous trash,0.95209,False
+realwaste-main/RealWaste/Plastic/Plastic_614.jpg,plastic,plastic,0.99025,False
+realwaste-main/RealWaste/Glass/Glass_70.jpg,glass,glass,0.99775,False
+realwaste-main/RealWaste/Vegetation/Vegetation_130.jpg,vegetation,vegetation,0.99405,False
+realwaste-main/RealWaste/Metal/Metal_53.jpg,metal,metal,0.65104,False
+realwaste-main/RealWaste/Paper/Paper_254.jpg,paper,paper,0.99835,False
+realwaste-main/RealWaste/Metal/Metal_502.jpg,metal,metal,0.99416,False
+realwaste-main/RealWaste/Plastic/Plastic_661.jpg,plastic,glass,0.83166,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_149.jpg,miscellaneous trash,miscellaneous trash,0.98305,False
+realwaste-main/RealWaste/Metal/Metal_467.jpg,metal,metal,0.99122,False
+realwaste-main/RealWaste/Vegetation/Vegetation_188.jpg,vegetation,vegetation,0.9556,False
+realwaste-main/RealWaste/Plastic/Plastic_36.jpg,plastic,plastic,0.99946,False
+realwaste-main/RealWaste/Food Organics/Food Organics_130.jpg,food organics,food organics,0.98368,False
+realwaste-main/RealWaste/Metal/Metal_376.jpg,metal,metal,0.99874,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_491.jpg,miscellaneous trash,food organics,0.77194,False
+realwaste-main/RealWaste/Metal/Metal_195.jpg,metal,metal,0.99727,False
+realwaste-main/RealWaste/Paper/Paper_30.jpg,paper,paper,0.96152,False
+realwaste-main/RealWaste/Vegetation/Vegetation_271.jpg,vegetation,vegetation,0.99285,False
+realwaste-main/RealWaste/Metal/Metal_583.jpg,metal,metal,0.99268,False
+realwaste-main/RealWaste/Cardboard/Cardboard_158.jpg,cardboard,cardboard,0.88613,False
+realwaste-main/RealWaste/Plastic/Plastic_267.jpg,plastic,plastic,0.77928,False
+realwaste-main/RealWaste/Glass/Glass_287.jpg,glass,glass,0.99847,False
+realwaste-main/RealWaste/Paper/Paper_136.jpg,paper,paper,0.98962,False
+realwaste-main/RealWaste/Metal/Metal_219.jpg,metal,metal,0.90067,False
+realwaste-main/RealWaste/Metal/Metal_170.jpg,metal,metal,0.99934,False
+realwaste-main/RealWaste/Food Organics/Food Organics_348.jpg,food organics,food organics,0.68716,False
+realwaste-main/RealWaste/Plastic/Plastic_360.jpg,plastic,glass,0.5066,False
+realwaste-main/RealWaste/Cardboard/Cardboard_176.jpg,cardboard,plastic,0.41665,True
+realwaste-main/RealWaste/Plastic/Plastic_464.jpg,plastic,plastic,0.99617,False
+realwaste-main/RealWaste/Glass/Glass_248.jpg,glass,glass,0.99737,False
+realwaste-main/RealWaste/Metal/Metal_148.jpg,metal,metal,0.98254,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_253.jpg,miscellaneous trash,plastic,0.79404,False
+realwaste-main/RealWaste/Paper/Paper_92.jpg,paper,paper,0.99142,False
+realwaste-main/RealWaste/Metal/Metal_29.jpg,metal,textile trash,0.43249,True
+realwaste-main/RealWaste/Vegetation/Vegetation_150.jpg,vegetation,vegetation,0.99575,False
+realwaste-main/RealWaste/Plastic/Plastic_450.jpg,plastic,plastic,0.57091,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_438.jpg,miscellaneous trash,plastic,0.70077,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_317.jpg,textile trash,textile trash,0.82287,False
+realwaste-main/RealWaste/Plastic/Plastic_385.jpg,plastic,plastic,0.96875,False
+realwaste-main/RealWaste/Paper/Paper_212.jpg,paper,paper,0.76728,False
+realwaste-main/RealWaste/Plastic/Plastic_74.jpg,plastic,cardboard,0.67374,False
+realwaste-main/RealWaste/Cardboard/Cardboard_117.jpg,cardboard,cardboard,0.472,False
+realwaste-main/RealWaste/Food Organics/Food Organics_221.jpg,food organics,food organics,0.78813,False
+realwaste-main/RealWaste/Plastic/Plastic_188.jpg,plastic,plastic,0.85482,False
+realwaste-main/RealWaste/Plastic/Plastic_295.jpg,plastic,plastic,0.91251,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_204.jpg,miscellaneous trash,miscellaneous trash,0.97899,False
+realwaste-main/RealWaste/Food Organics/Food Organics_215.jpg,food organics,food organics,0.99888,False
+realwaste-main/RealWaste/Plastic/Plastic_843.jpg,plastic,plastic,0.99751,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_173.jpg,textile trash,textile trash,0.96627,False
+realwaste-main/RealWaste/Paper/Paper_111.jpg,paper,paper,0.99854,False
+realwaste-main/RealWaste/Paper/Paper_154.jpg,paper,cardboard,0.38644,True
+realwaste-main/RealWaste/Plastic/Plastic_660.jpg,plastic,plastic,0.97808,False
+realwaste-main/RealWaste/Cardboard/Cardboard_285.jpg,cardboard,cardboard,0.70402,False
+realwaste-main/RealWaste/Paper/Paper_101.jpg,paper,paper,0.99113,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_441.jpg,miscellaneous trash,miscellaneous trash,0.99327,False
+realwaste-main/RealWaste/Paper/Paper_62.jpg,paper,paper,0.98423,False
+realwaste-main/RealWaste/Paper/Paper_426.jpg,paper,paper,0.9395,False
+realwaste-main/RealWaste/Metal/Metal_30.jpg,metal,metal,0.7343,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_471.jpg,miscellaneous trash,textile trash,0.61329,False
+realwaste-main/RealWaste/Paper/Paper_299.jpg,paper,paper,0.86263,False
+realwaste-main/RealWaste/Paper/Paper_58.jpg,paper,cardboard,0.59522,False
+realwaste-main/RealWaste/Food Organics/Food Organics_163.jpg,food organics,food organics,0.99821,False
+realwaste-main/RealWaste/Plastic/Plastic_752.jpg,plastic,plastic,0.97514,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_176.jpg,textile trash,textile trash,0.65927,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_472.jpg,miscellaneous trash,miscellaneous trash,0.91433,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_105.jpg,miscellaneous trash,miscellaneous trash,0.99969,False
+realwaste-main/RealWaste/Paper/Paper_496.jpg,paper,paper,0.67902,False
+realwaste-main/RealWaste/Cardboard/Cardboard_420.jpg,cardboard,cardboard,0.99191,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_312.jpg,miscellaneous trash,miscellaneous trash,0.98608,False
+realwaste-main/RealWaste/Plastic/Plastic_525.jpg,plastic,plastic,0.99572,False
+realwaste-main/RealWaste/Metal/Metal_569.jpg,metal,metal,0.67911,False
+realwaste-main/RealWaste/Food Organics/Food Organics_308.jpg,food organics,food organics,0.90981,False
+realwaste-main/RealWaste/Food Organics/Food Organics_5.jpg,food organics,vegetation,0.84895,False
+realwaste-main/RealWaste/Paper/Paper_150.jpg,paper,paper,0.99346,False
+realwaste-main/RealWaste/Vegetation/Vegetation_75.jpg,vegetation,vegetation,0.99807,False
+realwaste-main/RealWaste/Plastic/Plastic_5.jpg,plastic,plastic,0.90445,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_82.jpg,miscellaneous trash,miscellaneous trash,0.98914,False
+realwaste-main/RealWaste/Food Organics/Food Organics_304.jpg,food organics,food organics,0.74921,False
+realwaste-main/RealWaste/Metal/Metal_565.jpg,metal,metal,0.87571,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_332.jpg,miscellaneous trash,miscellaneous trash,0.90661,False
+realwaste-main/RealWaste/Glass/Glass_91.jpg,glass,glass,0.94745,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_18.jpg,textile trash,miscellaneous trash,0.40034,True
+realwaste-main/RealWaste/Plastic/Plastic_915.jpg,plastic,cardboard,0.53688,False
+realwaste-main/RealWaste/Cardboard/Cardboard_370.jpg,cardboard,cardboard,0.99395,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_282.jpg,miscellaneous trash,miscellaneous trash,0.92889,False
+realwaste-main/RealWaste/Glass/Glass_86.jpg,glass,metal,0.7036,False
+realwaste-main/RealWaste/Paper/Paper_188.jpg,paper,paper,0.7323,False
+realwaste-main/RealWaste/Plastic/Plastic_469.jpg,plastic,plastic,0.97918,False
+realwaste-main/RealWaste/Glass/Glass_9.jpg,glass,glass,0.44332,True
+realwaste-main/RealWaste/Food Organics/Food Organics_182.jpg,food organics,food organics,0.99998,False
+realwaste-main/RealWaste/Plastic/Plastic_217.jpg,plastic,plastic,0.96501,False
+realwaste-main/RealWaste/Cardboard/Cardboard_119.jpg,cardboard,cardboard,0.57818,False
+realwaste-main/RealWaste/Plastic/Plastic_920.jpg,plastic,plastic,0.44753,True
+realwaste-main/RealWaste/Vegetation/Vegetation_230.jpg,vegetation,vegetation,0.99874,False
+realwaste-main/RealWaste/Paper/Paper_437.jpg,paper,paper,0.62918,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_304.jpg,textile trash,miscellaneous trash,0.80722,False
+realwaste-main/RealWaste/Paper/Paper_100.jpg,paper,paper,0.97014,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_232.jpg,miscellaneous trash,plastic,0.71869,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_426.jpg,miscellaneous trash,plastic,0.68648,False
+realwaste-main/RealWaste/Plastic/Plastic_849.jpg,plastic,plastic,0.94413,False
+realwaste-main/RealWaste/Plastic/Plastic_349.jpg,plastic,plastic,0.98903,False
+realwaste-main/RealWaste/Vegetation/Vegetation_266.jpg,vegetation,vegetation,0.99267,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_481.jpg,miscellaneous trash,miscellaneous trash,0.97467,False
+realwaste-main/RealWaste/Food Organics/Food Organics_362.jpg,food organics,food organics,0.90605,False
+realwaste-main/RealWaste/Glass/Glass_34.jpg,glass,plastic,0.82523,False
+realwaste-main/RealWaste/Food Organics/Food Organics_58.jpg,food organics,food organics,0.99634,False
+realwaste-main/RealWaste/Metal/Metal_773.jpg,metal,metal,0.99045,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_228.jpg,textile trash,textile trash,0.99863,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_131.jpg,textile trash,textile trash,0.99847,False
+realwaste-main/RealWaste/Vegetation/Vegetation_129.jpg,vegetation,vegetation,0.9931,False
+realwaste-main/RealWaste/Plastic/Plastic_372.jpg,plastic,plastic,0.82577,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_110.jpg,textile trash,textile trash,0.99898,False
+realwaste-main/RealWaste/Metal/Metal_286.jpg,metal,metal,0.79923,False
+realwaste-main/RealWaste/Food Organics/Food Organics_347.jpg,food organics,food organics,0.89528,False
+realwaste-main/RealWaste/Plastic/Plastic_16.jpg,plastic,plastic,0.72164,False
+realwaste-main/RealWaste/Plastic/Plastic_233.jpg,plastic,plastic,0.98996,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_226.jpg,miscellaneous trash,miscellaneous trash,0.88506,False
+realwaste-main/RealWaste/Metal/Metal_627.jpg,metal,metal,0.64023,False
+realwaste-main/RealWaste/Metal/Metal_623.jpg,metal,metal,0.99003,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_355.jpg,miscellaneous trash,paper,0.57785,False
+realwaste-main/RealWaste/Vegetation/Vegetation_239.jpg,vegetation,vegetation,0.99224,False
+realwaste-main/RealWaste/Glass/Glass_83.jpg,glass,plastic,0.64511,False
+realwaste-main/RealWaste/Cardboard/Cardboard_79.jpg,cardboard,cardboard,0.99971,False
+realwaste-main/RealWaste/Vegetation/Vegetation_342.jpg,vegetation,vegetation,0.95675,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_196.jpg,textile trash,textile trash,0.99477,False
+realwaste-main/RealWaste/Plastic/Plastic_786.jpg,plastic,plastic,0.93543,False
+realwaste-main/RealWaste/Food Organics/Food Organics_101.jpg,food organics,miscellaneous trash,0.48321,False
+realwaste-main/RealWaste/Paper/Paper_233.jpg,paper,paper,0.99942,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_69.jpg,textile trash,miscellaneous trash,0.84326,False
+realwaste-main/RealWaste/Glass/Glass_39.jpg,glass,glass,0.96929,False
+realwaste-main/RealWaste/Vegetation/Vegetation_426.jpg,vegetation,vegetation,0.99301,False
+realwaste-main/RealWaste/Food Organics/Food Organics_383.jpg,food organics,food organics,0.99159,False
+realwaste-main/RealWaste/Plastic/Plastic_812.jpg,plastic,plastic,0.88775,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_475.jpg,miscellaneous trash,miscellaneous trash,0.97747,False
+realwaste-main/RealWaste/Cardboard/Cardboard_146.jpg,cardboard,cardboard,0.73092,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_302.jpg,textile trash,textile trash,0.99836,False
+realwaste-main/RealWaste/Cardboard/Cardboard_6.jpg,cardboard,cardboard,0.99693,False
+realwaste-main/RealWaste/Plastic/Plastic_322.jpg,plastic,plastic,0.9318,False
+realwaste-main/RealWaste/Cardboard/Cardboard_104.jpg,cardboard,plastic,0.96082,False
+realwaste-main/RealWaste/Cardboard/Cardboard_374.jpg,cardboard,cardboard,0.99662,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_37.jpg,textile trash,textile trash,0.97645,False
+realwaste-main/RealWaste/Plastic/Plastic_483.jpg,plastic,plastic,0.88796,False
+realwaste-main/RealWaste/Glass/Glass_313.jpg,glass,glass,0.98613,False
+realwaste-main/RealWaste/Food Organics/Food Organics_120.jpg,food organics,food organics,0.93534,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_108.jpg,miscellaneous trash,miscellaneous trash,0.97021,False
+realwaste-main/RealWaste/Metal/Metal_712.jpg,metal,metal,0.99796,False
+realwaste-main/RealWaste/Plastic/Plastic_330.jpg,plastic,plastic,0.9122,False
+realwaste-main/RealWaste/Plastic/Plastic_250.jpg,plastic,plastic,0.89722,False
+realwaste-main/RealWaste/Plastic/Plastic_534.jpg,plastic,plastic,0.34257,True
+realwaste-main/RealWaste/Textile Trash/Textile Trash_90.jpg,textile trash,textile trash,0.9959,False
+realwaste-main/RealWaste/Vegetation/Vegetation_187.jpg,vegetation,vegetation,0.98694,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_247.jpg,textile trash,textile trash,0.99589,False
+realwaste-main/RealWaste/Metal/Metal_680.jpg,metal,metal,0.81415,False
+realwaste-main/RealWaste/Metal/Metal_192.jpg,metal,metal,0.95525,False
+realwaste-main/RealWaste/Plastic/Plastic_581.jpg,plastic,plastic,0.99425,False
+realwaste-main/RealWaste/Vegetation/Vegetation_283.jpg,vegetation,vegetation,0.95755,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_157.jpg,miscellaneous trash,miscellaneous trash,0.97742,False
+realwaste-main/RealWaste/Cardboard/Cardboard_45.jpg,cardboard,cardboard,0.96885,False
+realwaste-main/RealWaste/Plastic/Plastic_51.jpg,plastic,plastic,0.80083,False
+realwaste-main/RealWaste/Metal/Metal_587.jpg,metal,metal,0.90156,False
+realwaste-main/RealWaste/Cardboard/Cardboard_168.jpg,cardboard,cardboard,0.81243,False
+realwaste-main/RealWaste/Paper/Paper_362.jpg,paper,paper,0.99967,False
+realwaste-main/RealWaste/Plastic/Plastic_34.jpg,plastic,plastic,0.58971,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_272.jpg,textile trash,textile trash,0.93538,False
+realwaste-main/RealWaste/Glass/Glass_140.jpg,glass,glass,0.99994,False
+realwaste-main/RealWaste/Metal/Metal_653.jpg,metal,miscellaneous trash,0.39726,True
+realwaste-main/RealWaste/Paper/Paper_499.jpg,paper,paper,0.99928,False
+realwaste-main/RealWaste/Plastic/Plastic_477.jpg,plastic,plastic,0.9987,False
+realwaste-main/RealWaste/Metal/Metal_748.jpg,metal,metal,0.64372,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_277.jpg,textile trash,textile trash,0.99944,False
+realwaste-main/RealWaste/Metal/Metal_107.jpg,metal,metal,0.98162,False
+realwaste-main/RealWaste/Cardboard/Cardboard_326.jpg,cardboard,cardboard,0.97186,False
+realwaste-main/RealWaste/Metal/Metal_652.jpg,metal,metal,0.99217,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_14.jpg,miscellaneous trash,miscellaneous trash,0.87064,False
+realwaste-main/RealWaste/Plastic/Plastic_545.jpg,plastic,plastic,0.95935,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_241.jpg,miscellaneous trash,miscellaneous trash,0.97572,False
+realwaste-main/RealWaste/Glass/Glass_54.jpg,glass,glass,0.98571,False
+realwaste-main/RealWaste/Cardboard/Cardboard_41.jpg,cardboard,cardboard,0.99523,False
+realwaste-main/RealWaste/Plastic/Plastic_440.jpg,plastic,plastic,0.9985,False
+realwaste-main/RealWaste/Food Organics/Food Organics_292.jpg,food organics,food organics,0.98896,False
+realwaste-main/RealWaste/Vegetation/Vegetation_336.jpg,vegetation,vegetation,0.99339,False
+realwaste-main/RealWaste/Vegetation/Vegetation_131.jpg,vegetation,vegetation,0.94325,False
+realwaste-main/RealWaste/Cardboard/Cardboard_373.jpg,cardboard,cardboard,0.99245,False
+realwaste-main/RealWaste/Plastic/Plastic_568.jpg,plastic,plastic,0.912,False
+realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_456.jpg,miscellaneous trash,miscellaneous trash,0.96761,False
+realwaste-main/RealWaste/Plastic/Plastic_509.jpg,plastic,plastic,0.71826,False
+realwaste-main/RealWaste/Metal/Metal_617.jpg,metal,metal,0.90088,False
+realwaste-main/RealWaste/Vegetation/Vegetation_233.jpg,vegetation,vegetation,0.99555,False
+realwaste-main/RealWaste/Metal/Metal_780.jpg,metal,cardboard,0.3499,True
+realwaste-main/RealWaste/Food Organics/Food Organics_351.jpg,food organics,food organics,0.99386,False
+realwaste-main/RealWaste/Paper/Paper_414.jpg,paper,paper,0.99937,False
+realwaste-main/RealWaste/Plastic/Plastic_258.jpg,plastic,metal,0.62475,False
+realwaste-main/RealWaste/Plastic/Plastic_472.jpg,plastic,plastic,0.99316,False
+realwaste-main/RealWaste/Glass/Glass_155.jpg,glass,glass,0.99136,False
+realwaste-main/RealWaste/Vegetation/Vegetation_90.jpg,vegetation,vegetation,0.92672,False
+realwaste-main/RealWaste/Plastic/Plastic_548.jpg,plastic,plastic,0.94877,False
+realwaste-main/RealWaste/Textile Trash/Textile Trash_193.jpg,textile trash,textile trash,0.99647,False
+realwaste-main/RealWaste/Vegetation/Vegetation_118.jpg,vegetation,vegetation,0.99845,False

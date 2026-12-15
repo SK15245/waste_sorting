@@ -1,0 +1,18 @@
+{
+  "method": "percentile bootstrap over pHash groups",
+  "seed": 42,
+  "repetitions": 5000,
+  "images": 711,
+  "groups": 711,
+  "confidence": 0.95,
+  "macro_f1": {
+    "estimate": 0.9004471837079697,
+    "lower": 0.8761730384374161,
+    "upper": 0.9220025123303983
+  },
+  "accuracy": {
+    "estimate": 0.90014064697609,
+    "lower": 0.8776371308016878,
+    "upper": 0.9212376933895922
+  }
+}

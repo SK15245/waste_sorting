@@ -1,0 +1,12 @@
+{
+  "cpu_threads": 3,
+  "warmup": 1,
+  "timed": 710,
+  "median_ms": 73.4684499998366,
+  "p95_ms": 164.01355999996647,
+  "model_bytes": 16354717,
+  "hand_seconds": 47.4562806999902,
+  "deep_seconds": 30.892592199999854,
+  "device": "cuda",
+  "n_images": 7279
+}

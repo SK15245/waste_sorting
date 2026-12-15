@@ -1,0 +1,13 @@
+﻿source,target,method,C,source_original,extra_target,validation_f1,n_test,macro_f1,accuracy
+RealWaste,RealWaste,source_only,0.01,2165,0,0.84709,463,0.84572,0.85097
+RealWaste,TrashNet,source_only,0.01,2165,0,0.84709,357,0.67513,0.68067
+RealWaste,RealWaste,strong_aug,0.01,2165,0,0.85207,463,0.84964,0.85529
+RealWaste,TrashNet,strong_aug,0.01,2165,0,0.85207,357,0.62941,0.63305
+RealWaste,RealWaste,target_10pct,0.01,2165,168,0.85514,463,0.85622,0.86177
+RealWaste,TrashNet,target_10pct,0.01,2165,168,0.85514,357,0.79235,0.79832
+TrashNet,RealWaste,source_only,0.01,1674,0,0.92766,463,0.53054,0.56156
+TrashNet,TrashNet,source_only,0.01,1674,0,0.92766,357,0.8766,0.87675
+TrashNet,RealWaste,strong_aug,0.01,1674,0,0.91965,463,0.52479,0.56371
+TrashNet,TrashNet,strong_aug,0.01,1674,0,0.91965,357,0.88164,0.88235
+TrashNet,RealWaste,target_10pct,0.1,1674,215,0.92303,463,0.71939,0.73434
+TrashNet,TrashNet,target_10pct,0.1,1674,215,0.92303,357,0.87612,0.87675

@@ -1,0 +1,27 @@
+{
+  "source": "D:\\HOCMAY\\results\\realwaste_cnn.pt",
+  "architecture": "efficientnet_b0",
+  "learning_rate": 5e-05,
+  "batch_size": 48,
+  "seed": 43,
+  "initial_validation_macro_f1": 0.8900334542334615,
+  "best_validation_macro_f1": 0.8900334542334615,
+  "best_epoch": 0,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.024527836591005325,
+      "validation_macro_f1": 0.8815178188213646
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01635320670902729,
+      "validation_macro_f1": 0.8827204908230226
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0104865413159132,
+      "validation_macro_f1": 0.8737444691522236
+    }
+  ]
+}

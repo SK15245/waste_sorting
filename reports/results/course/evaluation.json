@@ -1,0 +1,550 @@
+{
+  "counts": {
+    "train": 3327,
+    "validation": 714,
+    "test": 711
+  },
+  "labels": [
+    "cardboard",
+    "food organics",
+    "glass",
+    "metal",
+    "miscellaneous trash",
+    "paper",
+    "plastic",
+    "textile trash",
+    "vegetation"
+  ],
+  "winner_by_validation": "Random Forest",
+  "classifiers": {
+    "Cây quyết định": {
+      "validation_macro_f1": 0.5712014377799901,
+      "parameters": {
+        "max_depth": 16,
+        "min_samples_leaf": 9
+      },
+      "trials": [
+        {
+          "parameters": {
+            "max_depth": 8,
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.5360730177084102
+        },
+        {
+          "parameters": {
+            "max_depth": 8,
+            "min_samples_leaf": 9
+          },
+          "validation_macro_f1": 0.5397233944194135
+        },
+        {
+          "parameters": {
+            "max_depth": 16,
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.5582892109601287
+        },
+        {
+          "parameters": {
+            "max_depth": 16,
+            "min_samples_leaf": 9
+          },
+          "validation_macro_f1": 0.5712014377799901
+        }
+      ],
+      "test_macro_f1": 0.5983985917543957,
+      "test_accuracy": 0.5949367088607594,
+      "threshold": null,
+      "confusion_matrix": [
+        [
+          46,
+          2,
+          3,
+          5,
+          3,
+          5,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          42,
+          2,
+          2,
+          1,
+          0,
+          5,
+          1,
+          5
+        ],
+        [
+          3,
+          2,
+          40,
+          3,
+          3,
+          3,
+          5,
+          4,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          66,
+          14,
+          7,
+          9,
+          15,
+          0
+        ],
+        [
+          1,
+          5,
+          3,
+          9,
+          36,
+          3,
+          4,
+          2,
+          11
+        ],
+        [
+          5,
+          2,
+          5,
+          10,
+          2,
+          42,
+          3,
+          5,
+          1
+        ],
+        [
+          2,
+          5,
+          9,
+          13,
+          11,
+          10,
+          72,
+          14,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          6,
+          4,
+          4,
+          27,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          8,
+          0,
+          0,
+          0,
+          52
+        ]
+      ]
+    },
+    "Gaussian Naive Bayes": {
+      "validation_macro_f1": 0.5425890287977401,
+      "parameters": {
+        "var_smoothing": 1e-06
+      },
+      "trials": [
+        {
+          "parameters": {
+            "var_smoothing": 1e-06
+          },
+          "validation_macro_f1": 0.5425890287977401
+        },
+        {
+          "parameters": {
+            "var_smoothing": 0.001
+          },
+          "validation_macro_f1": 0.5208710190747685
+        },
+        {
+          "parameters": {
+            "var_smoothing": 0.01
+          },
+          "validation_macro_f1": 0.4591394407626547
+        }
+      ],
+      "test_macro_f1": 0.5151088741240222,
+      "test_accuracy": 0.5260196905766527,
+      "threshold": null,
+      "confusion_matrix": [
+        [
+          30,
+          5,
+          5,
+          2,
+          2,
+          12,
+          7,
+          3,
+          3
+        ],
+        [
+          0,
+          43,
+          4,
+          1,
+          0,
+          0,
+          3,
+          1,
+          9
+        ],
+        [
+          2,
+          2,
+          49,
+          2,
+          1,
+          4,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          22,
+          54,
+          3,
+          4,
+          10,
+          18,
+          2
+        ],
+        [
+          0,
+          4,
+          10,
+          7,
+          11,
+          1,
+          7,
+          16,
+          18
+        ],
+        [
+          7,
+          1,
+          5,
+          6,
+          3,
+          41,
+          5,
+          6,
+          1
+        ],
+        [
+          3,
+          20,
+          25,
+          8,
+          11,
+          3,
+          52,
+          10,
+          6
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          0,
+          5,
+          1,
+          31,
+          6
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          63
+        ]
+      ]
+    },
+    "Random Forest": {
+      "validation_macro_f1": 0.7678034079493412,
+      "parameters": {
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "trials": [
+        {
+          "parameters": {
+            "max_features": "sqrt",
+            "min_samples_leaf": 1
+          },
+          "validation_macro_f1": 0.7678034079493412
+        },
+        {
+          "parameters": {
+            "max_features": "sqrt",
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.7416892728177156
+        }
+      ],
+      "test_macro_f1": 0.7692283481815375,
+      "test_accuracy": 0.770745428973277,
+      "threshold": 0.4,
+      "confusion_matrix": [
+        [
+          55,
+          2,
+          0,
+          0,
+          1,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          47,
+          0,
+          1,
+          1,
+          0,
+          6,
+          0,
+          5
+        ],
+        [
+          2,
+          1,
+          48,
+          3,
+          0,
+          1,
+          7,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          98,
+          4,
+          4,
+          8,
+          2,
+          0
+        ],
+        [
+          1,
+          6,
+          4,
+          5,
+          43,
+          1,
+          6,
+          3,
+          5
+        ],
+        [
+          5,
+          1,
+          1,
+          4,
+          3,
+          55,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          11,
+          2,
+          4,
+          107,
+          7,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          5,
+          4,
+          4,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          64
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "validation_macro_f1": 0.6775597282409707,
+      "parameters": {
+        "logisticregression__C": 0.01
+      },
+      "trials": [
+        {
+          "parameters": {
+            "logisticregression__C": 0.01
+          },
+          "validation_macro_f1": 0.6775597282409707
+        },
+        {
+          "parameters": {
+            "logisticregression__C": 0.1
+          },
+          "validation_macro_f1": 0.668182278953928
+        },
+        {
+          "parameters": {
+            "logisticregression__C": 1.0
+          },
+          "validation_macro_f1": 0.6358199049586538
+        }
+      ],
+      "test_macro_f1": 0.7060256083583525,
+      "test_accuracy": 0.7074542897327707,
+      "threshold": 0.71,
+      "confusion_matrix": [
+        [
+          53,
+          4,
+          1,
+          2,
+          0,
+          3,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          47,
+          0,
+          1,
+          4,
+          0,
+          6,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          51,
+          1,
+          1,
+          1,
+          6,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          6,
+          84,
+          9,
+          2,
+          6,
+          5,
+          0
+        ],
+        [
+          1,
+          4,
+          8,
+          6,
+          39,
+          1,
+          9,
+          6,
+          0
+        ],
+        [
+          6,
+          1,
+          3,
+          1,
+          2,
+          54,
+          4,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          8,
+          13,
+          9,
+          2,
+          91,
+          7,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          6,
+          7,
+          3,
+          26,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          58
+        ]
+      ]
+    }
+  },
+  "kmeans_validation_ari": 0.10544066658989021
+}

@@ -1,0 +1,6 @@
+﻿path,actual,predicted,probability
+dataset-resized/cardboard/cardboard366.jpg,cardboard,paper,0.5456007122993469
+dataset-resized/glass/glass99.jpg,glass,metal,0.6515790820121765
+dataset-resized/metal/metal337.jpg,metal,glass,0.6569751501083374
+dataset-resized/paper/paper120.jpg,paper,cardboard,0.7112385034561157
+dataset-resized/plastic/plastic421.jpg,plastic,metal,0.7334222793579102

@@ -1,0 +1,6 @@
+﻿source,target,classes,train,validation,test,C,validation_macro_f1,macro_f1,accuracy
+RealWaste,RealWaste,9,3327,714,711,10,0.7468,0.764,0.7679
+RealWaste,RealWaste,5,2165,464,463,10,0.7886,0.8054,0.8078
+RealWaste,TrashNet,5,2165,464,357,10,0.7886,0.1323,0.2157
+TrashNet,RealWaste,5,1674,359,463,10,0.7799,0.2411,0.2786
+TrashNet,TrashNet,5,1674,359,357,10,0.7799,0.8068,0.8067

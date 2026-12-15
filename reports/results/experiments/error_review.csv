@@ -1,0 +1,31 @@
+﻿id,path,actual,predicted,probability,uncertain,group,observation
+1,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_372.jpg,miscellaneous trash,vegetation,0.83198,False,Bẩn hoặc bám tạp chất,Mảnh phẳng phủ nhiều vật liệu xanh nâu; vùng đỏ lệch sang mép trái và nền.
+2,realwaste-main/RealWaste/Glass/Glass_316.jpg,glass,plastic,0.58262,False,Trong suốt hoặc phản quang,Thân chai trong và nhãn in rõ; vùng đỏ trùm cả nhãn lẫn thành chai.
+3,realwaste-main/RealWaste/Glass/Glass_44.jpg,glass,plastic,0.68571,False,Trong suốt hoặc phản quang,Chai có cổ dài và thân trong; vùng đỏ tập trung vào thân có nhãn.
+4,realwaste-main/RealWaste/Glass/Glass_382.jpg,glass,plastic,0.63224,False,Hình dạng tương tự,Ảnh chụp thẳng vào miệng lọ nhỏ; thiếu góc nhìn thành bên để nhận chất liệu.
+5,realwaste-main/RealWaste/Food Organics/Food Organics_267.jpg,food organics,vegetation,0.54849,False,Hình dạng tương tự,Vật nâu thuôn dài giống cành khô; vùng đỏ chạy dọc vật.
+6,realwaste-main/RealWaste/Plastic/Plastic_147.jpg,plastic,metal,0.60637,False,Bao bì hoặc chữ in,Vật dạng ống có dải bóng và nhãn; vùng đỏ nằm ở thân dưới.
+7,realwaste-main/RealWaste/Paper/Paper_184.jpg,paper,cardboard,0.62608,False,Bao bì hoặc chữ in,Bìa ấn phẩm phẳng có ảnh và chữ; vùng đỏ lan ra mép phải.
+8,realwaste-main/RealWaste/Cardboard/Cardboard_123.jpg,cardboard,paper,0.63922,False,Bao bì hoặc chữ in,Bao carton có chữ và hình minh họa trông giống giấy in; vùng đỏ chủ yếu ở mép.
+9,realwaste-main/RealWaste/Plastic/Plastic_761.jpg,plastic,cardboard,0.39252,True,Biến dạng hoặc rách,Bao nhựa bị ép gập thành dạng hộp; nhãn thương hiệu chiếm phần lớn mặt nhìn thấy.
+10,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_272.jpg,miscellaneous trash,plastic,0.9587,False,Ranh giới nhãn mơ hồ,Chi tiết tròn đen có lỗ giống nắp nhựa; lớp rác hỗn hợp gồm nhiều chất liệu.
+11,realwaste-main/RealWaste/Paper/Paper_173.jpg,paper,textile trash,0.99321,False,Biến dạng hoặc rách,Dải giấy tối màu bị xoắn; nếp gấp tạo cảm giác giống vải.
+12,realwaste-main/RealWaste/Plastic/Plastic_41.jpg,plastic,metal,0.65979,False,Hình dạng tương tự,Miệng cốc và đáy tối che khuất chất liệu; vùng đỏ tập trung ở vành.
+13,realwaste-main/RealWaste/Glass/Glass_130.jpg,glass,paper,0.46254,False,Bao bì hoặc chữ in,Chai tối có hai dải nhãn sáng; vùng nóng tập trung vào dải nhãn.
+14,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_271.jpg,miscellaneous trash,plastic,0.67891,False,Ranh giới nhãn mơ hồ,Gói nhỏ nhiều lớp và chữ; bề mặt giống bao nhựa.
+15,realwaste-main/RealWaste/Cardboard/Cardboard_105.jpg,cardboard,textile trash,0.95498,False,Hình dạng tương tự,"Khay sáng có nếp gấp và vùng dập nổi, tạo kết cấu giống vải."
+16,realwaste-main/RealWaste/Glass/Glass_36.jpg,glass,metal,0.53131,False,Trong suốt hoặc phản quang,Cốc trong có phản xạ sáng; vùng đỏ bao gồm cả nền sát bên phải.
+17,realwaste-main/RealWaste/Paper/Paper_306.jpg,paper,textile trash,0.70098,False,Biến dạng hoặc rách,"Giấy đen xoắn thành nhiều nếp, hình dáng giống dải vải."
+18,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_317.jpg,miscellaneous trash,cardboard,0.46781,False,Ranh giới nhãn mơ hồ,Mảnh trắng vỡ mép có bề mặt phẳng; tín hiệu chất liệu trong ảnh yếu.
+19,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_385.jpg,miscellaneous trash,food organics,0.38101,True,Bẩn hoặc bám tạp chất,Vật xoắn bám bẩn có màu nâu giống phụ phẩm hữu cơ; CAM nhấn vào một mép.
+20,realwaste-main/RealWaste/Glass/Glass_241.jpg,glass,plastic,0.4839,False,Nhiều mảnh hoặc nhiều vật,Nhiều mảnh trong suốt chồng nhau; cạnh sắc và trong gợi cả thủy tinh lẫn nhựa.
+21,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_183.jpg,miscellaneous trash,textile trash,0.68332,False,Ranh giới nhãn mơ hồ,Mảnh xám có vân dệt nổi và biên mềm; vùng đỏ chỉ bao một đầu.
+22,realwaste-main/RealWaste/Textile Trash/Textile Trash_78.jpg,textile trash,miscellaneous trash,0.81329,False,Nhiều mảnh hoặc nhiều vật,"Vải, dây và phần ghép tạo nhiều hình dạng; vùng đỏ bao cụm ở giữa."
+23,realwaste-main/RealWaste/Textile Trash/Textile Trash_236.jpg,textile trash,metal,0.46052,False,Bao bì hoặc chữ in,Nhãn vải có chữ và dải bóng; mô hình có thể dựa vào mặt in.
+24,realwaste-main/RealWaste/Paper/Paper_144.jpg,paper,cardboard,0.54751,False,Bao bì hoặc chữ in,Xấp giấy gấp nhìn như mảnh bìa dày; vùng nóng lệch ra mép dưới.
+25,realwaste-main/RealWaste/Plastic/Plastic_750.jpg,plastic,miscellaneous trash,0.65965,False,Trong suốt hoặc phản quang,Màng nhựa trong nổi bọt hòa với nền; vùng nóng trùm cả nền.
+26,realwaste-main/RealWaste/Metal/Metal_144.jpg,metal,plastic,0.37659,True,Bao bì hoặc chữ in,"Nắp kim loại có mặt in màu, bề mặt phẳng giống bao nhựa; điểm cao nhất dưới ngưỡng."
+27,realwaste-main/RealWaste/Plastic/Plastic_756.jpg,plastic,miscellaneous trash,0.49316,False,Bẩn hoặc bám tạp chất,Mảnh bao nhựa loang bẩn làm khó nhận ra bề mặt ban đầu.
+28,realwaste-main/RealWaste/Miscellaneous Trash/Miscellaneous Trash_185.jpg,miscellaneous trash,textile trash,0.99242,False,Ranh giới nhãn mơ hồ,Dải tối đồng màu giống miếng vải; vùng đỏ trải trên toàn dải.
+29,realwaste-main/RealWaste/Plastic/Plastic_748.jpg,plastic,miscellaneous trash,0.76369,False,Trong suốt hoặc phản quang,Màng bọt trong suốt làm nền xuyên qua vật; vùng nóng phân tán.
+30,realwaste-main/RealWaste/Plastic/Plastic_66.jpg,plastic,metal,0.6662,False,Bao bì hoặc chữ in,"Hộp nhựa có nắp, màu in và mặt phẳng giống hộp kim loại."

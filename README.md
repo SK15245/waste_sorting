@@ -12,7 +12,7 @@ Lịch sử commit và đóng góp của từng thành viên trước khi chuy�
 |---|---|
 | `README.md`, `requirements.txt` | Hướng dẫn cài đặt và chạy; phiên bản thư viện |
 | `data/` | [Hướng dẫn và script tải dữ liệu](data/README.md), `manifest.csv` (tập chia cố định). Hai file ZIP đặt trong `data/raw/` và không đưa lên Git |
-| `notebooks/` | `01_eda.ipynb` (EDA, kế hoạch tiền xử lý, cách chia, chỉ số đánh giá), `02_experiments.ipynb` (đặc trưng, chéo miền, CNN, phân tích lỗi) |
+| `notebooks/` | `01_eda.ipynb` (EDA, kế hoạch tiền xử lý, cách chia, chỉ số đánh giá), `02_experiments.ipynb` (đặc trưng, chéo miền, CNN, phân tích lỗi), `03_models.ipynb` (mốc 3: baseline và các mô hình trên validation, ngân sách tinh chỉnh, chọn mô hình), `04_error_analysis.ipynb` (mốc 4: kết quả test, chéo miền, Grad-CAM, 30 ảnh sai, độ trễ CPU) |
 | `src/` | Tiền xử lý, đặc trưng, huấn luyện, đánh giá. `paths.py` khai báo mọi đường dẫn |
 | `models/` | Mô hình đã huấn luyện: `realwaste_cnn.pt`, `realwaste_svm.joblib`, `course_classifiers.joblib` |
 | `app/` | Ứng dụng demo Streamlit |
@@ -113,9 +113,10 @@ Chọn tệp hoặc camera. App hiện ba xác suất sau hiệu chỉnh nhiệt
 Trong VS Code, mở thư mục dự án rồi chọn trình thông dịch `.venv\Scripts\python.exe` trong **Python: Select Interpreter**. Mở `app/app.py`, bấm **▶ Run Python File**. Lần đầu nếu Streamlit hỏi email, nhấn Enter để bỏ trống. Trình duyệt dùng địa chỉ Local URL in trong terminal. Có thể chạy app ngay với trọng số đã lưu.
 
 - [Slide thuyết trình](reports/Thuyet_trinh_ML10.pptx) có 12 trang và ghi chú người trình bày cho 12 phút.
+- [Slide báo cáo giữa kỳ](reports/Giua_ky_ML10.pptx) có 5 trang cho mốc 3, chỉ dùng số liệu validation, kèm ghi chú người trình bày.
 - [Báo cáo](reports/Bao_cao_ML10.pdf) ghi kết quả trên RealWaste và TrashNet.
 - [Video demo](reports/Demo_ML10.mp4) minh họa cách chọn ảnh, đọc dự đoán và xem Grad-CAM.
-- [Notebook EDA](notebooks/01_eda.ipynb) và [notebook thực nghiệm](notebooks/02_experiments.ipynb) có kết quả đã chạy. Hai notebook chỉ đọc `data/manifest.csv` và `reports/results/`, nên chạy lại được mà không cần ZIP ảnh. Để chạy lại trong VS Code, cài phần mở rộng Jupyter, chạy `.\.venv\Scripts\python.exe -m pip install ipykernel`, mở từng notebook, chọn kernel của dự án rồi bấm **Run All**.
+- [Notebook EDA](notebooks/01_eda.ipynb), [notebook thực nghiệm](notebooks/02_experiments.ipynb) và [notebook so sánh mô hình](notebooks/03_models.ipynb) và [notebook phân tích lỗi](notebooks/04_error_analysis.ipynb) có kết quả đã chạy. Bốn notebook chỉ đọc `data/manifest.csv` và `reports/results/`, nên chạy lại được mà không cần ZIP ảnh. Để chạy lại trong VS Code, cài phần mở rộng Jupyter, chạy `.\.venv\Scripts\python.exe -m pip install ipykernel`, mở từng notebook, chọn kernel của dự án rồi bấm **Run All**.
 
 ## Phiên bản và giấy phép dữ liệu
 

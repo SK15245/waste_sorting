@@ -1,4 +1,5 @@
 """Train two ImageNet models on the existing group-aware RealWaste split."""
+import paths
 import argparse
 import csv
 import io
@@ -15,10 +16,10 @@ from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
 from torch import nn
 from torchvision import transforms
 
-from paths import CACHE, CNN_MODEL, MANIFEST, REALWASTE_ZIP, RESULTS
 from waste_cnn import ARCHITECTURES, INFERENCE, NORMALIZE, build
 
 
+ROOT = paths.ROOT
 AUGMENT = transforms.Compose([
     transforms.RandomResizedCrop(224, scale=(0.78, 1.0), ratio=(0.90, 1.1)),
     transforms.RandomHorizontalFlip(), transforms.RandomRotation(12),
@@ -130,8 +131,8 @@ def calibrate(logits, y):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
-    parser.add_argument("--results", type=Path, default=RESULTS)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
+    parser.add_argument("--results", type=Path, default=paths.RESULTS)
     parser.add_argument("--batch", type=int, default=48)
     args = parser.parse_args()
     torch.set_num_threads(3)
@@ -139,9 +140,9 @@ def main():
     np.random.seed(42)
     torch.manual_seed(42)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    torch.hub.set_dir(str(CACHE / "torch"))
+    torch.hub.set_dir(str(ROOT / ".cache" / "torch"))
     print(f"Training on {torch.cuda.get_device_name(0) if device.type == 'cuda' else 'CPU'}", flush=True)
-    data, labels = read_images(MANIFEST, args.realwaste)
+    data, labels = read_images(paths.MANIFEST, args.realwaste)
     print("RealWaste:", ", ".join(f"{p}={len(images)}" for p, images in data.items()), f"| classes={len(labels)} | batch={args.batch}", flush=True)
     print("Stage 1: classifier only. Stage 2: classifier + last two feature blocks.", flush=True)
     run = args.results / "cnn_runs" / time.strftime("%Y%m%d-%H%M%S")
@@ -169,8 +170,8 @@ def main():
     (run / "evaluation.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     tmp = run / "selected.pt"
     torch.save(dict(architecture=winner, labels=labels, state=state, temperature=temp, threshold=threshold), tmp)
-    CNN_MODEL.parent.mkdir(exist_ok=True)
-    tmp.replace(CNN_MODEL)
+    paths.MODELS.mkdir(parents=True, exist_ok=True)
+    tmp.replace(paths.CNN_MODEL)
     print(f"Selected {winner}; test Macro-F1={report['macro_f1']:.4f}; threshold={threshold:.2f}", flush=True)
     from plot_training import plot
     plot(run)

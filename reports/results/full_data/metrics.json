@@ -1,0 +1,222 @@
+{
+  "domain_counts": {
+    "RealWaste": 4752,
+    "TrashNet": 2527
+  },
+  "split_counts": {
+    "validation": 1094,
+    "train": 5097,
+    "test": 1088
+  },
+  "source_encoder_sha256": "571fd66c945f6c389c54fb6ed45f2ad48d01623836341e9ea514c459c20d7ccd",
+  "classes": [
+    "cardboard",
+    "food organics",
+    "glass",
+    "metal",
+    "miscellaneous trash",
+    "paper",
+    "plastic",
+    "textile trash",
+    "trash",
+    "vegetation"
+  ],
+  "trials": [
+    {
+      "C": 0.003,
+      "mean_validation_macro_f1": 0.7973799334544095,
+      "by_domain": {
+        "RealWaste": {
+          "clean": {
+            "n": 714,
+            "accuracy": 0.8585434173669467,
+            "macro_f1": 0.8653254911850029
+          },
+          "dark_noise": {
+            "n": 714,
+            "accuracy": 0.7829131652661064,
+            "macro_f1": 0.7812987438380556
+          },
+          "blur": {
+            "n": 714,
+            "accuracy": 0.742296918767507,
+            "macro_f1": 0.7493085093757074
+          }
+        },
+        "TrashNet": {
+          "clean": {
+            "n": 380,
+            "accuracy": 0.8578947368421053,
+            "macro_f1": 0.8294369012995162
+          },
+          "dark_noise": {
+            "n": 380,
+            "accuracy": 0.7921052631578948,
+            "macro_f1": 0.7755204938935512
+          },
+          "blur": {
+            "n": 380,
+            "accuracy": 0.7973684210526316,
+            "macro_f1": 0.7833894611346235
+          }
+        }
+      }
+    },
+    {
+      "C": 0.02,
+      "mean_validation_macro_f1": 0.7960519625640453,
+      "by_domain": {
+        "RealWaste": {
+          "clean": {
+            "n": 714,
+            "accuracy": 0.8487394957983193,
+            "macro_f1": 0.8559199303940317
+          },
+          "dark_noise": {
+            "n": 714,
+            "accuracy": 0.7717086834733894,
+            "macro_f1": 0.7707113166277637
+          },
+          "blur": {
+            "n": 714,
+            "accuracy": 0.7380952380952381,
+            "macro_f1": 0.7410150167642935
+          }
+        },
+        "TrashNet": {
+          "clean": {
+            "n": 380,
+            "accuracy": 0.8631578947368421,
+            "macro_f1": 0.831721405654385
+          },
+          "dark_noise": {
+            "n": 380,
+            "accuracy": 0.7921052631578948,
+            "macro_f1": 0.7789675572202558
+          },
+          "blur": {
+            "n": 380,
+            "accuracy": 0.8078947368421052,
+            "macro_f1": 0.7979765487235421
+          }
+        }
+      }
+    },
+    {
+      "C": 0.1,
+      "mean_validation_macro_f1": 0.7863503754908892,
+      "by_domain": {
+        "RealWaste": {
+          "clean": {
+            "n": 714,
+            "accuracy": 0.8487394957983193,
+            "macro_f1": 0.8518753577662053
+          },
+          "dark_noise": {
+            "n": 714,
+            "accuracy": 0.7591036414565826,
+            "macro_f1": 0.7589678969526539
+          },
+          "blur": {
+            "n": 714,
+            "accuracy": 0.7296918767507002,
+            "macro_f1": 0.7336711068252463
+          }
+        },
+        "TrashNet": {
+          "clean": {
+            "n": 380,
+            "accuracy": 0.8657894736842106,
+            "macro_f1": 0.8244720507239851
+          },
+          "dark_noise": {
+            "n": 380,
+            "accuracy": 0.7736842105263158,
+            "macro_f1": 0.7617555816514298
+          },
+          "blur": {
+            "n": 380,
+            "accuracy": 0.8026315789473685,
+            "macro_f1": 0.7873602590258145
+          }
+        }
+      }
+    }
+  ],
+  "selected_C": 0.003,
+  "temperature": 1.0499999999999998,
+  "threshold": 0.75,
+  "benchmark": {
+    "RealWaste": {
+      "clean": {
+        "n": 711,
+        "accuracy": 0.8846694796061885,
+        "macro_f1": 0.8875806133228683
+      },
+      "dark_noise": {
+        "n": 711,
+        "accuracy": 0.7665260196905767,
+        "macro_f1": 0.7674639713749816
+      },
+      "blur": {
+        "n": 711,
+        "accuracy": 0.7552742616033755,
+        "macro_f1": 0.7631765017948808
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 377,
+        "accuracy": 0.8249336870026526,
+        "macro_f1": 0.800617190841994
+      },
+      "dark_noise": {
+        "n": 377,
+        "accuracy": 0.726790450928382,
+        "macro_f1": 0.7067669820128368
+      },
+      "blur": {
+        "n": 377,
+        "accuracy": 0.7241379310344828,
+        "macro_f1": 0.6937174790872586
+      }
+    }
+  },
+  "baseline_random_forest_realwaste": {
+    "clean": {
+      "n": 711,
+      "accuracy": 0.770745428973277,
+      "macro_f1": 0.7692283481815375
+    },
+    "dark_noise": {
+      "n": 711,
+      "accuracy": 0.32208157524613223,
+      "macro_f1": 0.27161159775215
+    },
+    "blur": {
+      "n": 711,
+      "accuracy": 0.5780590717299579,
+      "macro_f1": 0.55497564297139
+    }
+  },
+  "baseline_cnn_realwaste": {
+    "clean": {
+      "n": 711,
+      "accuracy": 0.90014064697609,
+      "macro_f1": 0.9004471837079697
+    },
+    "dark_noise": {
+      "n": 711,
+      "accuracy": 0.6919831223628692,
+      "macro_f1": 0.6931709551881755
+    },
+    "blur": {
+      "n": 711,
+      "accuracy": 0.749648382559775,
+      "macro_f1": 0.7603845554130308
+    }
+  },
+  "final_fit_originals": 7279,
+  "final_fit_views": 21837,
+  "note": "Benchmark precedes the all-images refit. No independent field test of the final checkpoint."
+}

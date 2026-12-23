@@ -1,4 +1,5 @@
 from pathlib import Path
+import tempfile
 
 import torch
 from PIL import Image
@@ -11,6 +12,25 @@ NORMALIZE = transforms.Normalize((0.485, 0.456, 0.406), (0.229, 0.224, 0.225))
 INFERENCE = transforms.Compose([
     transforms.Resize((224, 224)), transforms.ToTensor(), NORMALIZE,
 ])
+
+
+def active_full_run(folder):
+    pointer = folder / "active_run.txt"
+    if not pointer.is_file():
+        return folder
+    relative = Path(pointer.read_text(encoding="utf-8").strip())
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError("Invalid full-data run path")
+    return folder / relative
+
+
+def activate_full_run(folder, run):
+    for name in ("evaluation_model.pt", "deployed.pt", "metrics.json"):
+        if not (run / name).is_file():
+            raise FileNotFoundError(run / name)
+    with tempfile.NamedTemporaryFile(mode="w", dir=folder, delete=False, encoding="utf-8") as stream:
+        stream.write(run.relative_to(folder).as_posix())
+    Path(stream.name).replace(folder / "active_run.txt")
 
 
 def build(arch, classes, pretrained=False):

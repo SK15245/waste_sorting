@@ -1,0 +1,57 @@
+{
+  "selected": {
+    "kind": "ensemble",
+    "param": [
+      41,
+      31,
+      33
+    ],
+    "dino_weight": 0.9,
+    "crop_weight": 0.6
+  },
+  "fit_splits": [
+    "train",
+    "validation"
+  ],
+  "training_images": 6191,
+  "evaluation_split": "test",
+  "benchmark": {
+    "RealWaste": {
+      "clean": {
+        "n": 711,
+        "accuracy": 0.9859353023909986,
+        "macro_f1": 0.9881492321880264
+      },
+      "dark_noise": {
+        "n": 711,
+        "accuracy": 0.9310829817158931,
+        "macro_f1": 0.9334838492450095
+      },
+      "blur": {
+        "n": 711,
+        "accuracy": 0.939521800281294,
+        "macro_f1": 0.9390553812373358
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 377,
+        "accuracy": 0.9628647214854111,
+        "macro_f1": 0.9562776425704594
+      },
+      "dark_noise": {
+        "n": 377,
+        "accuracy": 0.9257294429708223,
+        "macro_f1": 0.9054058943734664
+      },
+      "blur": {
+        "n": 377,
+        "accuracy": 0.9389920424403183,
+        "macro_f1": 0.9257474909040347
+      }
+    }
+  },
+  "clean_test_correct": 701,
+  "clean_test_total": 711,
+  "goal_reached_on_test": true
+}

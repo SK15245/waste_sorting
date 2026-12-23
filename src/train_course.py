@@ -1,4 +1,5 @@
 """Train the lecture classifiers and a separate K-means experiment on RealWaste."""
+import paths
 import argparse
 import csv
 import io
@@ -23,9 +24,9 @@ from sklearn.tree import DecisionTreeClassifier
 from threadpoolctl import threadpool_limits
 
 from baseline import features
-from paths import COURSE_MODELS, MANIFEST, REALWASTE_ZIP, RESULTS
 
 
+ROOT = paths.ROOT
 MODELS = {
     "Cây quyết định": (DecisionTreeClassifier(criterion="entropy", class_weight="balanced", random_state=42),
                         {"max_depth": [8, 16], "min_samples_leaf": [3, 9]}),
@@ -37,9 +38,10 @@ MODELS = {
 }
 
 
-def load_data(manifest, archive):
+def load_data(manifest, archive, validation_only=False):
     with manifest.open(encoding="utf-8-sig") as stream:
-        rows = [row for row in csv.DictReader(stream) if row["domain"] == "RealWaste"]
+        rows = [row for row in csv.DictReader(stream) if row["domain"] == "RealWaste"
+                and not (validation_only and row["split"] == "test")]
     vectors = []
     with zipfile.ZipFile(archive) as images:
         for i, row in enumerate(rows, 1):
@@ -65,10 +67,12 @@ def cutoff(model, x, y):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
-    parser.add_argument("--results", type=Path, default=RESULTS)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
+    parser.add_argument("--results", type=Path, default=paths.RESULTS)
+    parser.add_argument("--validation-only", action="store_true",
+                        help="Repeat the training grid without opening test images or replacing the app models.")
     args = parser.parse_args()
-    data = load_data(MANIFEST, args.realwaste)
+    data = load_data(paths.MANIFEST, args.realwaste, args.validation_only)
     x, y = data["train"]
     xv, yv = data["validation"]
     xt, yt = data["test"]
@@ -84,9 +88,18 @@ def main():
             print(f"{name} | {params} | val Macro-F1={score:.4f}", flush=True)
             if score > best_f1:
                 best, best_f1, best_params = model, score, params
-        fitted[name] = dict(model=best, threshold=cutoff(best, xv, yv))
+        fitted[name] = dict(model=best, threshold=cutoff(best, xv, yv), validation_macro_f1=best_f1)
         scores[name] = dict(validation_macro_f1=best_f1, parameters=best_params, trials=trials)
     winner = max(scores, key=lambda key: scores[key]["validation_macro_f1"])
+    if args.validation_only:
+        out = args.results / "course"
+        out.mkdir(parents=True, exist_ok=True)
+        report = dict(train=len(y), validation=len(yv), classifiers=scores, winner_by_validation=winner)
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=out, delete=False) as temp:
+            json.dump(report, temp, ensure_ascii=False, indent=2)
+        Path(temp.name).replace(out / "validation_repeat.json")
+        print(f"Selected on validation: {winner}", flush=True)
+        return
     for name, payload in fitted.items():
         pred = payload["model"].predict(xt)
         scores[name].update(test_macro_f1=f1_score(yt, pred, average="macro"),
@@ -98,13 +111,13 @@ def main():
                   winner_by_validation=winner, classifiers=scores, kmeans_validation_ari=ari)
     out = args.results / "course"
     out.mkdir(parents=True, exist_ok=True)
-    COURSE_MODELS.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as tmp:
         staging = Path(tmp)
         joblib.dump(fitted, staging / "classifiers.joblib", compress=3)
         (staging / "evaluation.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-        for file in staging.iterdir():
-            file.replace(COURSE_MODELS if file.suffix == ".joblib" else out / file.name)
+        paths.MODELS.mkdir(parents=True, exist_ok=True)
+        (staging / "classifiers.joblib").replace(paths.COURSE_MODELS)
+        (staging / "evaluation.json").replace(out / "evaluation.json")
     print(f"Selected: {winner}. Test Macro-F1={scores[winner]['test_macro_f1']:.4f}. K-means validation ARI={ari:.4f}.", flush=True)
 
 

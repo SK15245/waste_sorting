@@ -5,8 +5,23 @@ __pycache__/
 .ipynb_checkpoints/
 .github/modernize/
 *.zip
-data/raw/
 field_photos/
-reports/results/campus/
-reports/results/cnn_runs/*/*.pt
-reports/results/continuations/*/*.pt
+results/campus/
+results/cnn_runs/*/*.pt
+results/continuations/*/*.pt
+
+material_examples/*.jpg
+
+material_examples/*.png
+
+container_examples/*.jpg
+Thực tế/
+/data/raw/
+/data/Thực tế/
+/data/container_examples/**/*.jpg
+/data/material_examples/**/*.jpg
+/data/material_examples/**/*.png
+/reports/results/campus/
+/reports/results/cnn_runs/*/*.pt
+/reports/results/continuations/*/*.pt
+~$*

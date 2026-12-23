@@ -1,0 +1,62 @@
+{
+  "parent_run": "20261210-235541-152477",
+  "camera_used_for_training": true,
+  "camera_label_before_adaptation": "cardboard",
+  "camera_after_catalog_only": "paper",
+  "epoch": 70,
+  "kernel": false,
+  "camera_after": "textile trash",
+  "external_test": {
+    "textile trash": {
+      "total": 26,
+      "before": 1,
+      "after": 26
+    },
+    "glass": {
+      "total": 1,
+      "before": 0,
+      "after": 1
+    },
+    "paper": {
+      "total": 15,
+      "before": 9,
+      "after": 15
+    }
+  },
+  "benchmark": {
+    "RealWaste": {
+      "clean": {
+        "total": 711,
+        "before": 701,
+        "after": 701
+      },
+      "dark_noise": {
+        "total": 711,
+        "before": 662,
+        "after": 661
+      },
+      "blur": {
+        "total": 711,
+        "before": 668,
+        "after": 667
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "total": 377,
+        "before": 363,
+        "after": 363
+      },
+      "dark_noise": {
+        "total": 377,
+        "before": 349,
+        "after": 349
+      },
+      "blur": {
+        "total": 377,
+        "before": 354,
+        "after": 354
+      }
+    }
+  }
+}

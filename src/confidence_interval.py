@@ -1,4 +1,5 @@
 """Cluster bootstrap intervals for the deployed RealWaste CNN on its held-out test set."""
+import paths
 import csv
 import json
 from pathlib import Path
@@ -6,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 
-from paths import MANIFEST, RESULTS
+RESULTS = paths.RESULTS
 
 
 def read(path):
@@ -22,7 +23,7 @@ def metrics(matrix):
 
 
 def main():
-    test = {row["path"]: row for row in read(MANIFEST)
+    test = {row["path"]: row for row in read(paths.MANIFEST)
             if row["domain"] == "RealWaste" and row["split"] == "test"}
     out = RESULTS / "experiments"
     predictions = read(out / "cnn_predictions.csv")

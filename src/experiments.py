@@ -1,4 +1,5 @@
 """Reproduce feature ablations, domain adaptation and the audit of 9-class errors."""
+import paths
 import argparse
 import csv
 import io
@@ -22,7 +23,6 @@ from threadpoolctl import threadpool_limits
 from torchvision import models, transforms
 
 from baseline import COMMON, features, table
-from paths import CACHE, CNN_MODEL, EXPERIMENTS, MANIFEST, REALWASTE_ZIP, TRASHNET_ZIP
 from waste_cnn import INFERENCE, NORMALIZE, load_checkpoint, predict_image
 
 
@@ -52,8 +52,8 @@ def embeddings(net, images, transform, device, batch=48):
     return np.concatenate(chunks)
 
 
-def inspect_errors(out, images, rows, labels, realtest):
-    model, names, temp, threshold = load_checkpoint(CNN_MODEL)
+def inspect_errors(root, out, images, rows, labels, realtest):
+    model, names, temp, threshold = load_checkpoint(root/'models'/'realwaste_cnn.pt')
     errors, predictions, latencies = [], [], []
     order = np.random.default_rng(42).permutation(np.flatnonzero(realtest))
     for index in order:
@@ -83,22 +83,24 @@ def inspect_errors(out, images, rows, labels, realtest):
         sheet.save(out / f"errors_{start+1:02d}.jpg",quality=91)
     return dict(cpu_threads=torch.get_num_threads(), warmup=1, timed=len(latencies)-1,
                 median_ms=float(np.median(latencies[1:])), p95_ms=float(np.percentile(latencies[1:],95)),
-                model_bytes=CNN_MODEL.stat().st_size)
+                model_bytes=(root/'models'/'realwaste_cnn.pt').stat().st_size)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=paths.ROOT)
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
-    parser.add_argument("--trashnet", type=Path, default=TRASHNET_ZIP)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
+    parser.add_argument("--trashnet", type=Path, default=paths.TRASHNET_ZIP)
     args=parser.parse_args()
-    out=args.output or EXPERIMENTS
+    root=args.root
+    out=args.output or root/'reports'/'results'/"experiments"
     out.mkdir(exist_ok=True,parents=True)
     torch.manual_seed(42)
     torch.set_num_threads(3)
-    torch.hub.set_dir(str(CACHE/"torch"))
+    torch.hub.set_dir(str(root/".cache"/"torch"))
     device="cuda" if torch.cuda.is_available() else "cpu"
-    with MANIFEST.open(encoding="utf-8-sig") as f:
+    with (root/'data'/'manifest.csv').open(encoding="utf-8-sig") as f:
         rows=list(csv.DictReader(f))
     images, hand=[],[]
     seconds=0.
@@ -177,7 +179,7 @@ def main():
         ax.scatter(*coords[mask].T,s=11,alpha=.65,label=d)
     ax.legend(); ax.set(title="Embedding ImageNet của 650 ảnh huấn luyện",xlabel="t-SNE 1",ylabel="t-SNE 2")
     fig.tight_layout(); fig.savefig(out/"deep_tsne.png",dpi=145); plt.close(fig)
-    stats=inspect_errors(out,images,rows,y,rt)
+    stats=inspect_errors(root,out,images,rows,y,rt)
     stats.update(hand_seconds=seconds,deep_seconds=deep_s,device=device,n_images=len(y))
     (out/"timing.json").write_text(json.dumps(stats,indent=2),encoding="utf-8")
     print(json.dumps(stats,indent=2),flush=True)

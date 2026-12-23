@@ -1,4 +1,5 @@
 """Grad-CAM on a second domain, brightness outliers, CPU-only matched timing."""
+import paths
 import argparse
 import csv
 import io
@@ -13,22 +14,22 @@ from PIL import Image, ImageDraw, ImageOps
 from torchvision import models
 
 from baseline import COMMON,features,table
-from paths import CACHE,CNN_MODEL,EXPERIMENTS,MANIFEST,REALWASTE_ZIP,TRASHNET_ZIP
 from waste_cnn import INFERENCE,load_checkpoint,predict_image
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root",type=Path,default=paths.ROOT)
     parser.add_argument("--out",type=Path)
-    parser.add_argument("--realwaste",type=Path,default=REALWASTE_ZIP)
-    parser.add_argument("--trashnet",type=Path,default=TRASHNET_ZIP)
+    parser.add_argument("--realwaste",type=Path,default=paths.REALWASTE_ZIP)
+    parser.add_argument("--trashnet",type=Path,default=paths.TRASHNET_ZIP)
     a=parser.parse_args()
-    out=a.out or EXPERIMENTS
+    out=a.out or a.root/'reports'/'results/experiments'
     torch.set_num_threads(3)
-    torch.hub.set_dir(str(CACHE/"torch"))
-    model,labels,temp,_=load_checkpoint(CNN_MODEL)
+    torch.hub.set_dir(str(a.root/".cache/torch"))
+    model,labels,temp,_=load_checkpoint(a.root/'models'/'realwaste_cnn.pt')
     net=models.efficientnet_b0(weights="DEFAULT").eval()
-    with MANIFEST.open(encoding="utf-8-sig") as f: rows=list(csv.DictReader(f))
+    with (a.root/'data'/'manifest.csv').open(encoding="utf-8-sig") as f: rows=list(csv.DictReader(f))
     def get(z,r):
         with Image.open(io.BytesIO(z.read(r["path"]))) as image:
             return ImageOps.exif_transpose(image).convert("RGB")

@@ -1,0 +1,62 @@
+{
+  "camera": {
+    "before": "cardboard",
+    "before_score": 0.41175585985183716,
+    "after": "textile trash",
+    "after_score": 0.9951266050338745,
+    "threshold": 0.5
+  },
+  "external_test": {
+    "previous_test": {
+      "glass": {
+        "total": 1,
+        "correct": 1,
+        "predicted_textile": 0
+      },
+      "textile trash": {
+        "total": 55,
+        "correct": 53,
+        "predicted_textile": 53
+      },
+      "paper": {
+        "total": 25,
+        "correct": 25,
+        "predicted_textile": 0
+      }
+    },
+    "second_test": {
+      "textile trash": {
+        "total": 44,
+        "correct": 42,
+        "predicted_textile": 42
+      },
+      "paper": {
+        "total": 25,
+        "correct": 25,
+        "predicted_textile": 0
+      },
+      "glass": {
+        "total": 1,
+        "correct": 0,
+        "predicted_textile": 1
+      }
+    },
+    "test": {
+      "glass": {
+        "total": 1,
+        "correct": 1,
+        "predicted_textile": 0
+      },
+      "textile trash": {
+        "total": 26,
+        "correct": 26,
+        "predicted_textile": 26
+      },
+      "paper": {
+        "total": 15,
+        "correct": 15,
+        "predicted_textile": 0
+      }
+    }
+  }
+}

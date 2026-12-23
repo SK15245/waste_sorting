@@ -1,4 +1,5 @@
 """Analyze both ML10 archives and fit the classical SVM baseline on CPU."""
+import paths
 import argparse
 import csv
 import io
@@ -21,8 +22,6 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 from skimage.feature import hog, local_binary_pattern
 from threadpoolctl import threadpool_limits
-
-from paths import MANIFEST, REALWASTE_ZIP, RESULTS, SVM_MODEL, TRASHNET_ZIP
 
 COMMON = ["cardboard", "glass", "metal", "paper", "plastic"]
 PARTS = ["train", "validation", "test"]
@@ -133,7 +132,7 @@ def split_groups(rows, output):
         writer = csv.DictWriter(stream, fieldnames=["image_a", "image_b", "distance"])
         writer.writeheader()
         writer.writerows(pairs)
-    table(MANIFEST, rows)
+    table(paths.MANIFEST, rows)
     for key in sorted(sizes):
         subset = [r for r in rows if (r["domain"], r["label"]) == key]
         assert {r["split"] for r in subset} == set(PARTS), key
@@ -215,7 +214,7 @@ def evaluate(rows, x, output):
             if score > best_score:
                 best, best_score, best_cost = model, score, cost
         if not shared:
-            joblib.dump(best, SVM_MODEL, compress=3)
+            joblib.dump(best, paths.SVM_MODEL, compress=3)
         for target in (["RealWaste", "TrashNet"] if shared else [source]):
             test = (domains == target) & (parts == "test") & keep
             pred = best.predict(x[test])
@@ -236,11 +235,11 @@ def evaluate(rows, x, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
-    parser.add_argument("--trashnet", type=Path, default=TRASHNET_ZIP)
-    parser.add_argument("--output", type=Path, default=RESULTS)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
+    parser.add_argument("--trashnet", type=Path, default=paths.TRASHNET_ZIP)
+    parser.add_argument("--output", type=Path, default=paths.RESULTS)
     args = parser.parse_args()
-    for folder in (args.output, MANIFEST.parent, SVM_MODEL.parent):
+    for folder in (args.output, paths.MODELS, paths.DATA):
         folder.mkdir(parents=True, exist_ok=True)
     archives = {"RealWaste": args.realwaste, "TrashNet": args.trashnet}
     rows, x = scan(archives, args.output)

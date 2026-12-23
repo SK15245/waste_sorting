@@ -1,0 +1,226 @@
+﻿dataset,name,actual,predicted,confidence,uncertain
+container_examples,taco_0000.jpg,glass,glass,0.9968916773796082,False
+container_examples,taco_1335.jpg,glass,glass,0.994775652885437,False
+container_examples,taco_1389.jpg,glass,glass,0.9867194294929504,False
+container_examples,taco_0026.jpg,glass,glass,0.9617803692817688,False
+container_examples,taco_1160.jpg,glass,plastic,0.948790431022644,False
+container_examples,taco_1132.jpg,plastic,plastic,0.9937096834182739,False
+container_examples,taco_0027.jpg,plastic,plastic,0.738794207572937,False
+container_examples,taco_1312.jpg,plastic,plastic,0.6330063939094543,False
+container_examples,taco_1120.jpg,plastic,plastic,0.8221203088760376,False
+container_examples,taco_0084.jpg,plastic,plastic,0.9975749850273132,False
+container_examples,taco_0005.jpg,plastic,plastic,0.9858300089836121,False
+container_examples,taco_0686.jpg,plastic,plastic,0.9934301972389221,False
+container_examples,taco_1159.jpg,plastic,plastic,0.8417896628379822,False
+container_examples,taco_1155.jpg,plastic,plastic,0.9921173453330994,False
+container_examples,taco_1045.jpg,plastic,plastic,0.7853114604949951,False
+container_examples,taco_1157.jpg,plastic,plastic,0.9942724704742432,False
+container_examples,taco_1304.jpg,plastic,plastic,0.9043870568275452,False
+container_examples,taco_1328.jpg,plastic,plastic,0.9917305111885071,False
+container_examples,taco_0042.jpg,metal,metal,0.9707148671150208,False
+container_examples,taco_0019.jpg,metal,metal,0.9916131496429443,False
+container_examples,taco_0034.jpg,metal,metal,0.9912371635437012,False
+container_examples,taco_1123.jpg,metal,metal,0.9817734360694885,False
+container_examples,taco_0709.jpg,metal,metal,0.9961954355239868,False
+container_examples,taco_1056.jpg,metal,metal,0.9427953362464905,False
+container_examples,taco_0710.jpg,metal,metal,0.9914835095405579,False
+container_examples,taco_0051.jpg,metal,metal,0.9820557236671448,False
+container_examples,taco_0722.jpg,metal,metal,0.993219792842865,False
+container_examples,taco_1387.jpg,metal,metal,0.8876098394393921,False
+material_examples,cr-005-black_0.jpg,glass,glass,0.9843935370445251,False
+material_examples,keychron-desk-mat_0.jpg,textile trash,textile trash,0.6939553022384644,False
+material_examples,keychron-desk-mat_4.jpg,textile trash,glass,0.5043367743492126,False
+material_examples,keychron-desk-mat_7.jpg,textile trash,textile trash,0.5902549028396606,False
+material_examples,keychron-desk-mat_10.jpg,textile trash,textile trash,0.7235717177391052,False
+material_examples,keychron-desk-mat_13.jpg,textile trash,textile trash,0.9759239554405212,False
+material_examples,carroll-shelby-ken-miles-and-the-gt40_0.jpg,textile trash,textile trash,0.990692675113678,False
+material_examples,river-dust_0.jpg,textile trash,textile trash,0.998842179775238,False
+material_examples,porsche-956_0.jpg,textile trash,textile trash,0.9319813847541809,False
+material_examples,countach-foothills_0.jpg,textile trash,textile trash,0.9550116062164307,False
+material_examples,glare_0.jpg,textile trash,textile trash,0.9973167777061462,False
+material_examples,hungry-alligator_0.jpg,textile trash,textile trash,0.9940724968910217,False
+material_examples,mystic-sampler_0.jpg,textile trash,textile trash,0.9950950145721436,False
+material_examples,nsx-by-ozgmx_0.jpg,textile trash,textile trash,0.9966080188751221,False
+material_examples,the-purple-stellar-nursery-ngc-346-1_0.jpg,textile trash,textile trash,0.9993983507156372,False
+material_examples,design-for-salon-ceiling-hotel-candamo-1_0.jpg,textile trash,textile trash,0.9539535641670227,False
+material_examples,crimson-lotus_0.jpg,textile trash,textile trash,0.9950544834136963,False
+material_examples,gramps-garage_0.jpg,textile trash,textile trash,0.9738412499427795,False
+material_examples,green-gingham_0.jpg,textile trash,textile trash,0.9738689064979553,False
+material_examples,the-ten_0.jpg,textile trash,textile trash,0.9824998378753662,False
+material_examples,cobalt-and-clover_0.jpg,textile trash,textile trash,0.9965092539787292,False
+material_examples,yosemite-national-park-topo-pad_0.jpg,textile trash,textile trash,0.9866429567337036,False
+material_examples,the-great-wave-off-kanagawa-by-hokusai_0.jpg,textile trash,paper,0.9547321796417236,False
+material_examples,tan-douglas-tartan_0.jpg,textile trash,textile trash,0.9870283603668213,False
+material_examples,monaco-gp-93-1_0.jpg,textile trash,textile trash,0.9269508719444275,False
+material_examples,damascus_0.jpg,textile trash,textile trash,0.9931966066360474,False
+material_examples,fayes-ferrari_0.jpg,textile trash,textile trash,0.9957608580589294,False
+material_examples,the-red-luna_0.jpg,textile trash,textile trash,0.9794838428497314,False
+material_examples,realtree-edge-snow-1_0.jpg,textile trash,textile trash,0.9043151140213013,False
+material_examples,cosmic-cliffs-in-the-carina-nebula_0.jpg,textile trash,textile trash,0.9990424513816833,False
+material_examples,strata-magma_0.jpg,textile trash,textile trash,0.9971758127212524,False
+material_examples,porsche-959_0.jpg,textile trash,textile trash,0.9074602723121643,False
+material_examples,chantilly_0.jpg,textile trash,textile trash,0.9920182824134827,False
+material_examples,mpco-experience_0.jpg,textile trash,textile trash,0.8990771174430847,False
+material_examples,linux-cheat-sheet-pad_0.jpg,textile trash,textile trash,0.993181049823761,False
+material_examples,yugen_0.jpg,textile trash,textile trash,0.9882671236991882,False
+material_examples,18a-hornets_0.jpg,textile trash,textile trash,0.9397181272506714,False
+material_examples,strata-zonar_0.jpg,textile trash,textile trash,0.9984448552131653,False
+material_examples,out-of-many-one_0.jpg,textile trash,textile trash,0.8742393255233765,False
+material_examples,midnight-blooms_0.jpg,textile trash,textile trash,0.9894687533378601,False
+material_examples,zoom-map_0.jpg,textile trash,textile trash,0.9990308284759521,False
+material_examples,magma-bubbles_0.jpg,textile trash,textile trash,0.9987241625785828,False
+material_examples,dragonfish-nebula_0.jpg,textile trash,textile trash,0.9996008276939392,False
+material_examples,la-la-land-2016-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.994570791721344,False
+material_examples,dachshund_0.jpg,textile trash,textile trash,0.9956828355789185,False
+material_examples,skeleton-spectre-by-utagawa-kuniyoshi-1_0.jpg,textile trash,textile trash,0.8851978778839111,False
+material_examples,james-1-19_0.jpg,textile trash,textile trash,0.6730243563652039,False
+material_examples,crimson-roar_0.jpg,textile trash,textile trash,0.9807683825492859,False
+material_examples,mpco-fabrics_0.jpg,textile trash,textile trash,0.9967005848884583,False
+material_examples,spirited-away-2001-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.990797758102417,False
+material_examples,montauk-nautical-chart-pad_0.jpg,textile trash,textile trash,0.9941985607147217,False
+material_examples,the-last-of-the-buffalo_0.jpg,textile trash,textile trash,0.8001063466072083,False
+material_examples,apollo-11_0.jpg,textile trash,textile trash,0.9223572015762329,False
+material_examples,torres-del-paine-topo-pad_0.jpg,textile trash,textile trash,0.9961775541305542,False
+material_examples,thicky-thick_0.jpg,textile trash,textile trash,0.9972472786903381,False
+material_examples,mitzukis-mustang_0.jpg,textile trash,textile trash,0.9907042384147644,False
+material_examples,edward-gorey-i-have-no-notion-not-a-clue-notecard_0.jpg,paper,paper,0.9996247291564941,False
+material_examples,edward-gorey-illustrations-from-melange-funeste-notecard_0.jpg,paper,paper,0.8787612915039062,False
+material_examples,edward-gorey-sam-and-emma-notecard_0.jpg,paper,paper,0.9890462756156921,False
+material_examples,william-s-rice-hollyhock-garden-birthday-card_0.jpg,paper,paper,0.9933649301528931,False
+material_examples,edward-gorey-he-wrote-it-all-down-zealously-notecard_0.jpg,paper,paper,0.9769158959388733,False
+material_examples,edward-gorey-i-hope-you-will-not-make-a-fuss-notecard_0.jpg,paper,paper,0.9995369911193848,False
+material_examples,edward-gorey-upon-your-person-keep-a-pill-notecard_0.jpg,paper,paper,0.9977710247039795,False
+material_examples,charles-robinson-a-black-cat-holiday-postcard_0.jpg,paper,paper,0.9922738671302795,False
+material_examples,cassius-marcellus-coolidge-a-friend-in-need-notecard_0.jpg,paper,paper,0.9731113314628601,False
+material_examples,roy-lichtenstein-sweet-dreams-baby-postcard_0.jpg,paper,paper,0.8224296569824219,False
+material_examples,odilon-redon-three-vases-of-flowers-birthday-card_0.jpg,paper,paper,0.9778494834899902,False
+material_examples,kobayashi-kiyochika-a-whale-and-three-fish-sitting-down-to-a-formal-dinner-of-russian-sailors-postcard_0.jpg,paper,paper,0.9524291157722473,False
+material_examples,edward-gorey-not-take-amiss-notecard_0.jpg,paper,paper,0.9964826107025146,False
+material_examples,carl-kahler-my-wife-s-lovers-notecard_0.jpg,paper,paper,0.7840045690536499,False
+material_examples,quest-for-knowledge-notecard_0.jpg,paper,paper,0.8865135908126831,False
+material_examples,tsuchiya-koitsu-shojin-lake-by-mount-fuji-postcard_0.jpg,paper,paper,0.9863126873970032,False
+material_examples,pierre-auguste-renoir-two-girls-reading-notecard_0.jpg,paper,paper,0.9838338494300842,False
+material_examples,kazuyuki-ohtsu-an-early-spring-and-mountains-birthday-card_0.jpg,paper,paper,0.9834011197090149,False
+material_examples,charley-harper-limp-on-a-limb-birthday-card_0.jpg,paper,paper,0.9704229831695557,False
+material_examples,turn-it-up-postcard_0.jpg,paper,paper,0.9710862040519714,False
+material_examples,a-j-casson-oriental-poppies-postcard_0.jpg,paper,paper,0.9930269122123718,False
+material_examples,hula-sister-postcard_0.jpg,paper,paper,0.9063529372215271,False
+material_examples,tamara-madden-remembering-tamara-notecard_0.jpg,paper,paper,0.9987618923187256,False
+material_examples,witches-coven-postcard_0.jpg,paper,paper,0.8887584805488586,False
+material_examples,edward-gorey-i-trust-that-you-are-pleased-birthday-card_0.jpg,paper,paper,0.9966593980789185,False
+material_examples,photoshop-shortcuts-pad-macos_0.jpg,textile trash,textile trash,0.9887246489524841,False
+material_examples,pippi-s-porsche_0.jpg,textile trash,textile trash,0.9822997450828552,False
+material_examples,izuno-mitsu-by-hasui_0.jpg,textile trash,paper,0.8245717287063599,False
+material_examples,solidworks-shortcuts-pad-windows_0.jpg,textile trash,textile trash,0.9925553202629089,False
+material_examples,harry-potter-and-the-prisoner-of-azkaban-2004-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.9905857443809509,False
+material_examples,sakuras-subaru_0.jpg,textile trash,textile trash,0.9857726693153381,False
+material_examples,interstellar-2014-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.9898596405982971,False
+material_examples,basketball-1891-2_0.jpg,textile trash,textile trash,0.9929666519165039,False
+material_examples,voltage-valkyrie_0.jpg,textile trash,textile trash,0.9936749339103699,False
+material_examples,okinawa-by-ozgmx_0.jpg,textile trash,textile trash,0.9825488328933716,False
+material_examples,patchwork_0.jpg,textile trash,textile trash,0.8348580002784729,False
+material_examples,machinami-by-satomi_0.jpg,textile trash,textile trash,0.9982206225395203,False
+material_examples,baseball-cards-1_0.jpg,textile trash,textile trash,0.9747183322906494,False
+material_examples,howls-moving-castle-2004-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.9941571950912476,False
+material_examples,the-shogun_0.jpg,textile trash,textile trash,0.9921426773071289,False
+material_examples,orchid-jungle_0.jpg,textile trash,textile trash,0.9964236617088318,False
+material_examples,photoshop-shortcuts-pad-windows_0.jpg,textile trash,textile trash,0.993370532989502,False
+material_examples,holiday-plaid_0.jpg,textile trash,textile trash,0.9877339601516724,False
+material_examples,the-fall-of-phaeton_0.jpg,textile trash,textile trash,0.979066789150238,False
+material_examples,spirit-awakened_0.jpg,textile trash,textile trash,0.9635019302368164,False
+material_examples,revit-shortcuts-pad-windows_0.jpg,textile trash,textile trash,0.9844025373458862,False
+material_examples,spider-man-into-the-spider-verse-2018-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.991259753704071,False
+material_examples,whispers-of-the-northern-sky_0.jpg,textile trash,textile trash,0.9809908866882324,False
+material_examples,emerald-garden_0.jpg,textile trash,textile trash,0.9958205223083496,False
+material_examples,solid-colors-2026-summer_0.jpg,textile trash,textile trash,0.9313837885856628,False
+material_examples,pollice-verso-1_0.jpg,textile trash,textile trash,0.9850761294364929,False
+material_examples,shinobu-s-supra_0.jpg,textile trash,textile trash,0.9976158142089844,False
+material_examples,autocad-shortcuts-pad-windows_0.jpg,textile trash,textile trash,0.9949305653572083,False
+material_examples,flying-magpies-by-seitei_0.jpg,textile trash,paper,0.4934313893318176,True
+material_examples,fishing-lures_0.jpg,textile trash,textile trash,0.9837538599967957,False
+material_examples,strata-groove_0.jpg,textile trash,textile trash,0.9969011545181274,False
+material_examples,chikashi-s-celica_0.jpg,textile trash,textile trash,0.9948110580444336,False
+material_examples,spider-man-brand-new-day-2026-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.9934473633766174,False
+material_examples,los-angeles-stadium-1_0.jpg,textile trash,textile trash,0.9780356884002686,False
+material_examples,princess-mononoke-1997-movie-barcode-desk-mat_0.jpg,textile trash,textile trash,0.9879760146141052,False
+material_examples,excel-shortcuts-pad-windows_0.jpg,textile trash,textile trash,0.9944544434547424,False
+material_examples,changing-leaves_0.jpg,textile trash,textile trash,0.9915819764137268,False
+material_examples,konners-kei-truck_0.jpg,textile trash,textile trash,0.9564234018325806,False
+material_examples,tokyo-taimuzu_0.jpg,textile trash,textile trash,0.9888098835945129,False
+material_examples,skulls_0.jpg,textile trash,textile trash,0.9989925026893616,False
+material_examples,charley-harper-box-seat-notecard_0.jpg,paper,paper,0.7446566820144653,False
+material_examples,lawren-s-harris-red-house-and-yellow-sleigh-notecard_0.jpg,paper,paper,0.9953125715255737,False
+material_examples,visions-of-the-future-the-grand-tour-postcard_0.jpg,paper,paper,0.5534277558326721,False
+material_examples,yard-hippo-postcard_0.jpg,paper,paper,0.9416191577911377,False
+material_examples,read-my-mind-postcard_0.jpg,paper,paper,0.8327456712722778,False
+material_examples,erin-e-hunter-iceland-poppies-birthday-card_0.jpg,paper,paper,0.8657975196838379,False
+material_examples,salvador-dali-the-persistence-of-memory-notecard_0.jpg,paper,paper,0.7928009033203125,False
+material_examples,winfred-rembert-ben-shorter-iv-birthday-card_0.jpg,paper,paper,0.9890696406364441,False
+material_examples,william-s-rice-marigolds-notecard_0.jpg,paper,paper,0.992031455039978,False
+material_examples,this-is-an-adult-world-its-problems-are-up-to-you-postcard_0.jpg,paper,paper,0.9797764420509338,False
+material_examples,edward-gorey-illustration-from-the-lost-lions-birthday-card_0.jpg,paper,paper,0.9962716102600098,False
+material_examples,kate-blairstone-big-red-notecard_0.jpg,paper,paper,0.8135364055633545,False
+material_examples,edward-gorey-ballet-in-a-nutshell-notecard_0.jpg,paper,paper,0.989234983921051,False
+material_examples,babies-on-pots-postcard_0.jpg,paper,paper,0.3565257787704468,True
+material_examples,molly-hashimoto-black-crowned-night-heron-notecard_0.jpg,paper,paper,0.9862781167030334,False
+material_examples,charley-harper-isle-royale-notecard_0.jpg,paper,paper,0.6495012044906616,False
+material_examples,jack-stuppin-catskill-moon-birthday-card_0.jpg,paper,paper,0.9984509944915771,False
+material_examples,kate-krasin-aspen-notecard_0.jpg,paper,paper,0.9909723997116089,False
+material_examples,smoking-nuns-postcard_0.jpg,paper,paper,0.7387470006942749,False
+material_examples,edward-gorey-bibliophile-with-cats-notecard_0.jpg,paper,paper,0.9979782700538635,False
+material_examples,deb-stoner-allium-gooseneck-loosestrife-and-red-currants-birthday-card_0.jpg,paper,paper,0.9033265113830566,False
+material_examples,george-barbier-love-desire-and-death-notecard_0.jpg,paper,paper,0.9931161999702454,False
+material_examples,edward-gorey-the-pedalling-palludinis-postcard_0.jpg,paper,paper,0.9964234232902527,False
+material_examples,edward-gorey-pigs-with-champagne-birthday-card_0.jpg,paper,paper,0.9993940591812134,False
+material_examples,edward-gorey-the-pincushion-affair-postcard_0.jpg,paper,paper,0.9990033507347107,False
+material_examples,greg-2-deskpad_0.jpg,textile trash,textile trash,0.3900558054447174,True
+material_examples,noire-deskpad_0.jpg,textile trash,textile trash,0.9485282897949219,False
+material_examples,zombie-deskpad_0.jpg,textile trash,textile trash,0.9947399497032166,False
+material_examples,lamzu-maya-mouse-pad.jpg,textile trash,textile trash,0.48639434576034546,True
+material_examples,lamzu-maya-glass-mousepad.jpg,glass,glass,0.4313962161540985,True
+material_examples,pro-series-meiy-glass-mousepad-1_main.jpg,glass,glass,0.4665740132331848,True
+material_examples,guitar-fretboard-pad_main.jpg,textile trash,textile trash,0.9931660294532776,False
+material_examples,get-along-lil-doggie_main.jpg,textile trash,textile trash,0.913935661315918,False
+material_examples,spacecraft-cockpit_main.jpg,textile trash,textile trash,0.9344589114189148,False
+material_examples,japanese-garden_main.jpg,textile trash,textile trash,0.9975825548171997,False
+material_examples,great-smoky-mountains-topo-pad_main.jpg,textile trash,textile trash,0.9950622916221619,False
+material_examples,flux_main.jpg,textile trash,textile trash,0.9965581297874451,False
+material_examples,chevelle-ss_main.jpg,textile trash,textile trash,0.9697425961494446,False
+material_examples,suzuka-circuit-by-ozgmx_main.jpg,textile trash,textile trash,0.9293524026870728,False
+material_examples,bluebeam-revu-shortcuts-pad-windows_main.jpg,textile trash,textile trash,0.9912823438644409,False
+material_examples,celeste_main.jpg,textile trash,textile trash,0.8609595894813538,False
+material_examples,osakas-overlander_main.jpg,textile trash,textile trash,0.996823787689209,False
+material_examples,map_main.jpg,textile trash,textile trash,0.9992107152938843,False
+material_examples,whiling-away-the-summer-by-wu-li-white-black_main.jpg,textile trash,textile trash,0.9743462800979614,False
+material_examples,dot-grid-pad_main.jpg,textile trash,textile trash,0.9958989024162292,False
+material_examples,sunset-silk-1_main.jpg,textile trash,textile trash,0.9945066571235657,False
+material_examples,color-pallete_main.jpg,textile trash,textile trash,0.9862203598022461,False
+material_examples,boeing_main.jpg,textile trash,textile trash,0.616901159286499,False
+material_examples,luna-2_main.jpg,textile trash,textile trash,0.9793857336044312,False
+material_examples,flannel-plaids-2026-fall_main.jpg,textile trash,textile trash,0.9911413192749023,False
+material_examples,ichiba-night_main.jpg,textile trash,textile trash,0.9671441316604614,False
+material_examples,draftpad_main.jpg,textile trash,textile trash,0.9644409418106079,False
+material_examples,mathematics-cabinet_main.jpg,textile trash,textile trash,0.9164893627166748,False
+material_examples,koi_main.jpg,textile trash,textile trash,0.9990934133529663,False
+material_examples,reindeer-sweater_main.jpg,textile trash,textile trash,0.9936652183532715,False
+material_examples,ryugashima-island-by-hasui_main.jpg,textile trash,textile trash,0.5349748134613037,False
+material_examples,backstab_main.jpg,textile trash,textile trash,0.8070297837257385,False
+material_examples,billy-hassell-roseate-spoonbills-at-sunset-notecard_main.jpg,paper,paper,0.9971030354499817,False
+material_examples,edouard-manet-the-cafe-concert-birthday-card_main.jpg,paper,paper,0.99272221326828,False
+material_examples,tim-pitsiulak-running-rabbit-notecard_main.jpg,paper,paper,0.9927905797958374,False
+material_examples,phyllis-shafer-hopes-lupine-birthday-card_main.jpg,paper,paper,0.9762762784957886,False
+material_examples,steve-and-bonnie-harmston-bad-moon-rising-notecard_main.jpg,paper,paper,0.8688293099403381,False
+material_examples,david-cohen-sea-turtle-notecard_main.jpg,paper,paper,0.9539209008216858,False
+material_examples,tsz-kam-begonia-in-a-pot-birthday-card_main.jpg,paper,paper,0.9234400391578674,False
+material_examples,casey-gray-still-life-with-flowers-birthday-card_main.jpg,paper,paper,0.9283483028411865,False
+material_examples,david-galchutt-natures-crowning-glory-notecard_main.jpg,paper,paper,0.9890292882919312,False
+material_examples,osuitok-ipeelee-owl-fox-and-hare-legend-notecard_main.jpg,paper,paper,0.9805667996406555,False
+material_examples,carlos-gamez-de-francisco-pink-unicorn-birthday-card_main.jpg,paper,paper,0.9987749457359314,False
+material_examples,taking-the-wheel-postcard_main.jpg,paper,paper,0.5412375330924988,False
+material_examples,wassily-kandinsky-squares-with-concentric-rings-notecard_main.jpg,paper,paper,0.827871561050415,False
+material_examples,chiachio-giannone-angoumois-normandie-notecard_main.jpg,paper,paper,0.9763094782829285,False
+material_examples,w-w-denslow-the-wonderful-wizard-of-oz-she-caught-toto-by-the-ear-postcard_main.jpg,paper,paper,0.9984920024871826,False
+field_original,1797034551089_206934289953389989_4894834104187850391_b7713325daa07b4176dbe26a76723bc6.jpg,plastic,cardboard,0.39348316192626953,True
+field_original,1797406583865_4141648567415333632_4141648567415333632_9d730df372a0859827a2746a818f9799.jpg,paper,paper,0.9916731715202332,False
+field_original,1797406746808_4141648567415333632_4141648567415333632_051c158dfb44a0eb094fb774f864ea2b.jpg,plastic,plastic,0.8569251894950867,False
+field_original,1797406939430_4141648567415333632_4141648567415333632_b886b06016815838dc434394fdfae483.jpg,metal,plastic,0.9135204553604126,False

@@ -1,4 +1,5 @@
 """Controlled validation-only study of MobileNetV3 hyperparameters."""
+import paths
 import argparse
 import csv
 import io
@@ -14,26 +15,27 @@ from torch import nn
 from torchvision import transforms
 
 from baseline import table
-from paths import CACHE, EXPERIMENTS, MANIFEST, REALWASTE_ZIP
 from train_cnn import AUGMENT, encode
 from waste_cnn import INFERENCE, NORMALIZE, build
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=paths.ROOT)
     parser.add_argument("--output", type=Path)
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
     args=parser.parse_args()
-    out=args.output or EXPERIMENTS
+    root=args.root
+    out=args.output or root/'reports'/'results'/"experiments"
     out.mkdir(parents=True,exist_ok=True)
     torch.set_num_threads(3)
-    torch.hub.set_dir(str(CACHE/"torch"))
+    torch.hub.set_dir(str(root/".cache"/"torch"))
     device="cuda" if torch.cuda.is_available() else "cpu"
-    with MANIFEST.open(encoding="utf-8-sig") as f:
+    with (root/'data'/'manifest.csv').open(encoding="utf-8-sig") as f:
         rows=[r for r in csv.DictReader(f) if r["domain"]=="RealWaste" and r["split"]!="test"]
     labels=sorted(set(r["label"] for r in rows))
     data={"train":[],"validation":[]}
-    cache=CACHE/"realwaste224"
+    cache=root/".cache"/"realwaste224"
     with zipfile.ZipFile(args.realwaste) as z:
         for r in rows:
             path=cache/r["label"]/Path(r["path"]).with_suffix(".png").name

@@ -1,4 +1,5 @@
 """Fine-tune a saved RealWaste classifier and compare it on the original validation split."""
+import paths
 import argparse
 import csv
 import io
@@ -14,10 +15,10 @@ from PIL import Image, ImageOps
 from torch import nn
 
 from train_cnn import AUGMENT, calibrate, encode, forward_tail, logits_for, metric
-from paths import CNN_MODEL, MANIFEST, REALWASTE_ZIP, RESULTS
 from waste_cnn import INFERENCE, build
 
 
+ROOT = paths.ROOT
 
 
 def read_split(rows, archive, split, labels):
@@ -36,8 +37,8 @@ def read_split(rows, archive, split, labels):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--checkpoint", type=Path, default=CNN_MODEL)
-    parser.add_argument("--realwaste", type=Path, default=REALWASTE_ZIP)
+    parser.add_argument("--checkpoint", type=Path, default=paths.CNN_MODEL)
+    parser.add_argument("--realwaste", type=Path, default=paths.REALWASTE_ZIP)
     parser.add_argument("--epochs", type=int, default=6)
     args = parser.parse_args()
     if args.epochs < 1:
@@ -54,11 +55,11 @@ def main():
     model.eval().requires_grad_(False)
     print(f"Loaded {args.checkpoint} | {checkpoint['architecture']} | "
           f"{torch.cuda.get_device_name() if device.type == 'cuda' else 'CPU'}", flush=True)
-    parent = RESULTS / "continuations"
-    parent.mkdir(parents=True, exist_ok=True)
+    parent = paths.RESULTS / "continuations"
+    parent.mkdir(exist_ok=True)
     run = Path(tempfile.mkdtemp(prefix="run-", dir=parent))
     print(f"Run: {run}", flush=True)
-    with MANIFEST.open(encoding="utf-8-sig") as stream:
+    with (paths.MANIFEST).open(encoding="utf-8-sig") as stream:
         rows = list(csv.DictReader(stream))
     with zipfile.ZipFile(args.realwaste) as archive:
         train = read_split(rows, archive, "train", labels)

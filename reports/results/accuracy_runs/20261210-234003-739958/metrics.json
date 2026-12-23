@@ -1,0 +1,702 @@
+{
+  "target": 0.98,
+  "criterion": "Top-1 accuracy on all clean RealWaste validation images",
+  "parent": "results/full_data/runs/20261210-230602-64def5",
+  "encoder_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "input_size": 336,
+  "incumbent_validation": 0.8823529411764706,
+  "baseline_validation": {
+    "RealWaste": {
+      "clean": {
+        "n": 714,
+        "accuracy": 0.8823529411764706,
+        "macro_f1": 0.8823657322560948
+      },
+      "dark_noise": {
+        "n": 714,
+        "accuracy": 0.8165266106442577,
+        "macro_f1": 0.8180825428527068
+      },
+      "blur": {
+        "n": 714,
+        "accuracy": 0.8417366946778712,
+        "macro_f1": 0.8411766339710841
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 380,
+        "accuracy": 0.9131578947368421,
+        "macro_f1": 0.8978928738631464
+      },
+      "dark_noise": {
+        "n": 380,
+        "accuracy": 0.8421052631578947,
+        "macro_f1": 0.8120232407922424
+      },
+      "blur": {
+        "n": 380,
+        "accuracy": 0.8842105263157894,
+        "macro_f1": 0.8749402211132041
+      }
+    }
+  },
+  "trials": [
+    {
+      "kind": "logistic",
+      "param": 0.0003,
+      "best_accuracy": 0.9327731092436975
+    },
+    {
+      "kind": "logistic",
+      "param": 0.003,
+      "best_accuracy": 0.9411764705882353
+    },
+    {
+      "kind": "logistic",
+      "param": 0.03,
+      "best_accuracy": 0.938375350140056
+    },
+    {
+      "kind": "logistic",
+      "param": 0.3,
+      "best_accuracy": 0.938375350140056
+    },
+    {
+      "kind": "rbf",
+      "param": 0.22,
+      "best_accuracy": 0.9425770308123249
+    },
+    {
+      "kind": "rbf",
+      "param": 0.65,
+      "best_accuracy": 0.9467787114845938
+    },
+    {
+      "kind": "rbf",
+      "param": 1.4,
+      "best_accuracy": 0.9425770308123249
+    },
+    {
+      "kind": "mlp",
+      "param": 70,
+      "best_accuracy": 0.9593837535014006,
+      "best_epoch": 70,
+      "history": [
+        {
+          "epoch": 1,
+          "accuracy": 0.9257703423500061,
+          "cross_entropy": 0.25789639353752136
+        },
+        {
+          "epoch": 2,
+          "accuracy": 0.9327731132507324,
+          "cross_entropy": 0.22422294318675995
+        },
+        {
+          "epoch": 3,
+          "accuracy": 0.9285714626312256,
+          "cross_entropy": 0.20922638475894928
+        },
+        {
+          "epoch": 4,
+          "accuracy": 0.9397759437561035,
+          "cross_entropy": 0.20196691155433655
+        },
+        {
+          "epoch": 5,
+          "accuracy": 0.9397759437561035,
+          "cross_entropy": 0.19801339507102966
+        },
+        {
+          "epoch": 6,
+          "accuracy": 0.936974823474884,
+          "cross_entropy": 0.19545431435108185
+        },
+        {
+          "epoch": 7,
+          "accuracy": 0.9411764740943909,
+          "cross_entropy": 0.20515206456184387
+        },
+        {
+          "epoch": 8,
+          "accuracy": 0.942577064037323,
+          "cross_entropy": 0.18857140839099884
+        },
+        {
+          "epoch": 9,
+          "accuracy": 0.948179304599762,
+          "cross_entropy": 0.1860514134168625
+        },
+        {
+          "epoch": 10,
+          "accuracy": 0.9453781843185425,
+          "cross_entropy": 0.18825918436050415
+        },
+        {
+          "epoch": 11,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.1894948035478592
+        },
+        {
+          "epoch": 12,
+          "accuracy": 0.9397759437561035,
+          "cross_entropy": 0.19149109721183777
+        },
+        {
+          "epoch": 13,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.1921403408050537
+        },
+        {
+          "epoch": 14,
+          "accuracy": 0.9439775943756104,
+          "cross_entropy": 0.18478889763355255
+        },
+        {
+          "epoch": 15,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.18548986315727234
+        },
+        {
+          "epoch": 16,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.18180610239505768
+        },
+        {
+          "epoch": 17,
+          "accuracy": 0.9439775943756104,
+          "cross_entropy": 0.18672260642051697
+        },
+        {
+          "epoch": 18,
+          "accuracy": 0.9495798349380493,
+          "cross_entropy": 0.18422862887382507
+        },
+        {
+          "epoch": 19,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.18130582571029663
+        },
+        {
+          "epoch": 20,
+          "accuracy": 0.9439775943756104,
+          "cross_entropy": 0.1843031346797943
+        },
+        {
+          "epoch": 21,
+          "accuracy": 0.9453781843185425,
+          "cross_entropy": 0.1771571934223175
+        },
+        {
+          "epoch": 22,
+          "accuracy": 0.9453781843185425,
+          "cross_entropy": 0.1803698092699051
+        },
+        {
+          "epoch": 23,
+          "accuracy": 0.9509804248809814,
+          "cross_entropy": 0.17552199959754944
+        },
+        {
+          "epoch": 24,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.17567460238933563
+        },
+        {
+          "epoch": 25,
+          "accuracy": 0.9467787146568298,
+          "cross_entropy": 0.1754785031080246
+        },
+        {
+          "epoch": 26,
+          "accuracy": 0.9509804248809814,
+          "cross_entropy": 0.17451483011245728
+        },
+        {
+          "epoch": 27,
+          "accuracy": 0.9495798349380493,
+          "cross_entropy": 0.1722794771194458
+        },
+        {
+          "epoch": 28,
+          "accuracy": 0.9495798349380493,
+          "cross_entropy": 0.16774803400039673
+        },
+        {
+          "epoch": 29,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.1726725548505783
+        },
+        {
+          "epoch": 30,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.16680654883384705
+        },
+        {
+          "epoch": 31,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.17493924498558044
+        },
+        {
+          "epoch": 32,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.1685933917760849
+        },
+        {
+          "epoch": 33,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.17411519587039948
+        },
+        {
+          "epoch": 34,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.17013801634311676
+        },
+        {
+          "epoch": 35,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.17383737862110138
+        },
+        {
+          "epoch": 36,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16966041922569275
+        },
+        {
+          "epoch": 37,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.1682344526052475
+        },
+        {
+          "epoch": 38,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.1701793670654297
+        },
+        {
+          "epoch": 39,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.1680196076631546
+        },
+        {
+          "epoch": 40,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.17140188813209534
+        },
+        {
+          "epoch": 41,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16953879594802856
+        },
+        {
+          "epoch": 42,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.16970133781433105
+        },
+        {
+          "epoch": 43,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.16944852471351624
+        },
+        {
+          "epoch": 44,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.1659822016954422
+        },
+        {
+          "epoch": 45,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.16798478364944458
+        },
+        {
+          "epoch": 46,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.17058654129505157
+        },
+        {
+          "epoch": 47,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.16985008120536804
+        },
+        {
+          "epoch": 48,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.16536346077919006
+        },
+        {
+          "epoch": 49,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.16882933676242828
+        },
+        {
+          "epoch": 50,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.1659753918647766
+        },
+        {
+          "epoch": 51,
+          "accuracy": 0.9523809552192688,
+          "cross_entropy": 0.16927804052829742
+        },
+        {
+          "epoch": 52,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.16598130762577057
+        },
+        {
+          "epoch": 53,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.16717562079429626
+        },
+        {
+          "epoch": 54,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16579845547676086
+        },
+        {
+          "epoch": 55,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.16842149198055267
+        },
+        {
+          "epoch": 56,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16798123717308044
+        },
+        {
+          "epoch": 57,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.1689150631427765
+        },
+        {
+          "epoch": 58,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.16747260093688965
+        },
+        {
+          "epoch": 59,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16486994922161102
+        },
+        {
+          "epoch": 60,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16611641645431519
+        },
+        {
+          "epoch": 61,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16396665573120117
+        },
+        {
+          "epoch": 62,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.16585677862167358
+        },
+        {
+          "epoch": 63,
+          "accuracy": 0.9551820755004883,
+          "cross_entropy": 0.16573476791381836
+        },
+        {
+          "epoch": 64,
+          "accuracy": 0.9537815451622009,
+          "cross_entropy": 0.16798566281795502
+        },
+        {
+          "epoch": 65,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.1671086698770523
+        },
+        {
+          "epoch": 66,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.16578713059425354
+        },
+        {
+          "epoch": 67,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.16619972884655
+        },
+        {
+          "epoch": 68,
+          "accuracy": 0.9579831957817078,
+          "cross_entropy": 0.1653549075126648
+        },
+        {
+          "epoch": 69,
+          "accuracy": 0.9565826654434204,
+          "cross_entropy": 0.16653595864772797
+        },
+        {
+          "epoch": 70,
+          "accuracy": 0.9593837857246399,
+          "cross_entropy": 0.16615669429302216
+        }
+      ]
+    }
+  ],
+  "fine_tune_history": [
+    {
+      "epoch": 1,
+      "validation_top1": 0.9523809523809523
+    },
+    {
+      "epoch": 2,
+      "validation_top1": 0.9551820728291317
+    },
+    {
+      "epoch": 3,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 4,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 5,
+      "validation_top1": 0.9551820728291317
+    },
+    {
+      "epoch": 6,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 7,
+      "validation_top1": 0.9551820728291317
+    },
+    {
+      "epoch": 8,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 9,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 10,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 11,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 12,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 13,
+      "validation_top1": 0.9551820728291317
+    },
+    {
+      "epoch": 14,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 15,
+      "validation_top1": 0.9565826330532213
+    },
+    {
+      "epoch": 16,
+      "validation_top1": 0.9565826330532213
+    }
+  ],
+  "selected": {
+    "kind": "mlp",
+    "param": 70,
+    "dino_weight": 1.0,
+    "crop_weight": 0.0
+  },
+  "validation": {
+    "RealWaste": {
+      "clean": {
+        "n": 714,
+        "accuracy": 0.9593837535014006,
+        "macro_f1": 0.9598689776165781
+      },
+      "dark_noise": {
+        "n": 714,
+        "accuracy": 0.9061624649859944,
+        "macro_f1": 0.905759432507528
+      },
+      "blur": {
+        "n": 714,
+        "accuracy": 0.9187675070028011,
+        "macro_f1": 0.9199454149902544
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 380,
+        "accuracy": 0.9763157894736842,
+        "macro_f1": 0.9764821059311232
+      },
+      "dark_noise": {
+        "n": 380,
+        "accuracy": 0.9157894736842105,
+        "macro_f1": 0.9064048230221569
+      },
+      "blur": {
+        "n": 380,
+        "accuracy": 0.9473684210526315,
+        "macro_f1": 0.9436064388105887
+      }
+    }
+  },
+  "validation_error_pairs": [
+    {
+      "actual": "miscellaneous trash",
+      "predicted": "plastic",
+      "count": 5
+    },
+    {
+      "actual": "metal",
+      "predicted": "plastic",
+      "count": 4
+    },
+    {
+      "actual": "vegetation",
+      "predicted": "food organics",
+      "count": 4
+    },
+    {
+      "actual": "glass",
+      "predicted": "metal",
+      "count": 2
+    },
+    {
+      "actual": "miscellaneous trash",
+      "predicted": "textile trash",
+      "count": 2
+    },
+    {
+      "actual": "paper",
+      "predicted": "metal",
+      "count": 2
+    },
+    {
+      "actual": "plastic",
+      "predicted": "glass",
+      "count": 2
+    },
+    {
+      "actual": "cardboard",
+      "predicted": "plastic",
+      "count": 1
+    },
+    {
+      "actual": "food organics",
+      "predicted": "miscellaneous trash",
+      "count": 1
+    },
+    {
+      "actual": "food organics",
+      "predicted": "vegetation",
+      "count": 1
+    },
+    {
+      "actual": "glass",
+      "predicted": "plastic",
+      "count": 1
+    },
+    {
+      "actual": "miscellaneous trash",
+      "predicted": "food organics",
+      "count": 1
+    },
+    {
+      "actual": "miscellaneous trash",
+      "predicted": "paper",
+      "count": 1
+    },
+    {
+      "actual": "miscellaneous trash",
+      "predicted": "metal",
+      "count": 1
+    },
+    {
+      "actual": "textile trash",
+      "predicted": "paper",
+      "count": 1
+    }
+  ],
+  "benchmark": {
+    "RealWaste": {
+      "clean": {
+        "n": 711,
+        "accuracy": 0.9690576652601969,
+        "macro_f1": 0.9724481115803589
+      },
+      "dark_noise": {
+        "n": 711,
+        "accuracy": 0.9113924050632911,
+        "macro_f1": 0.9111594101044732
+      },
+      "blur": {
+        "n": 711,
+        "accuracy": 0.9353023909985936,
+        "macro_f1": 0.9387894786935319
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 377,
+        "accuracy": 0.9575596816976127,
+        "macro_f1": 0.9396750516238227
+      },
+      "dark_noise": {
+        "n": 377,
+        "accuracy": 0.9098143236074271,
+        "macro_f1": 0.895858177147693
+      },
+      "blur": {
+        "n": 377,
+        "accuracy": 0.9204244031830239,
+        "macro_f1": 0.900228930720557
+      }
+    }
+  },
+  "incumbent_benchmark": {
+    "RealWaste": {
+      "clean": {
+        "n": 711,
+        "accuracy": 0.9057665260196905,
+        "macro_f1": 0.9056855915332479
+      },
+      "dark_noise": {
+        "n": 711,
+        "accuracy": 0.8312236286919831,
+        "macro_f1": 0.8346235583300438
+      },
+      "blur": {
+        "n": 711,
+        "accuracy": 0.8607594936708861,
+        "macro_f1": 0.8651633004841428
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "n": 377,
+        "accuracy": 0.8620689655172413,
+        "macro_f1": 0.8506628209563815
+      },
+      "dark_noise": {
+        "n": 377,
+        "accuracy": 0.8090185676392573,
+        "macro_f1": 0.7705756423818445
+      },
+      "blur": {
+        "n": 377,
+        "accuracy": 0.8514588859416445,
+        "macro_f1": 0.8204776299376482
+      }
+    }
+  },
+  "clean_test_correct": 689,
+  "clean_test_total": 711,
+  "goal_reached_on_test": false,
+  "temperature": 0.7999999999999999,
+  "threshold": 0.5,
+  "final_fit_originals": 7279
+}

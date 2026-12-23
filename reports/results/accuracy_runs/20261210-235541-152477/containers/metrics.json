@@ -1,0 +1,53 @@
+{
+  "train": 90,
+  "validation": 28,
+  "validation_before": 22,
+  "validation_after": 27,
+  "rw_validation_before": 691,
+  "rw_validation_after": 691,
+  "kernel": true,
+  "epoch": 25,
+  "weight": 1.0,
+  "promoted": true,
+  "benchmark": {
+    "RealWaste": {
+      "clean": {
+        "total": 711,
+        "before": 701,
+        "after": 701
+      },
+      "dark_noise": {
+        "total": 711,
+        "before": 661,
+        "after": 659
+      },
+      "blur": {
+        "total": 711,
+        "before": 667,
+        "after": 667
+      }
+    },
+    "TrashNet": {
+      "clean": {
+        "total": 377,
+        "before": 363,
+        "after": 363
+      },
+      "dark_noise": {
+        "total": 377,
+        "before": 349,
+        "after": 347
+      },
+      "blur": {
+        "total": 377,
+        "before": 354,
+        "after": 351
+      }
+    }
+  },
+  "external": {
+    "total": 28,
+    "before": 25,
+    "after": 27
+  }
+}

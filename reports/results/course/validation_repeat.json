@@ -1,0 +1,119 @@
+{
+  "train": 3327,
+  "validation": 714,
+  "classifiers": {
+    "Cây quyết định": {
+      "validation_macro_f1": 0.5712014377799901,
+      "parameters": {
+        "max_depth": 16,
+        "min_samples_leaf": 9
+      },
+      "trials": [
+        {
+          "parameters": {
+            "max_depth": 8,
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.5360730177084102
+        },
+        {
+          "parameters": {
+            "max_depth": 8,
+            "min_samples_leaf": 9
+          },
+          "validation_macro_f1": 0.5397233944194135
+        },
+        {
+          "parameters": {
+            "max_depth": 16,
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.5582892109601287
+        },
+        {
+          "parameters": {
+            "max_depth": 16,
+            "min_samples_leaf": 9
+          },
+          "validation_macro_f1": 0.5712014377799901
+        }
+      ]
+    },
+    "Gaussian Naive Bayes": {
+      "validation_macro_f1": 0.5425890287977401,
+      "parameters": {
+        "var_smoothing": 1e-06
+      },
+      "trials": [
+        {
+          "parameters": {
+            "var_smoothing": 1e-06
+          },
+          "validation_macro_f1": 0.5425890287977401
+        },
+        {
+          "parameters": {
+            "var_smoothing": 0.001
+          },
+          "validation_macro_f1": 0.5208710190747685
+        },
+        {
+          "parameters": {
+            "var_smoothing": 0.01
+          },
+          "validation_macro_f1": 0.4591394407626547
+        }
+      ]
+    },
+    "Random Forest": {
+      "validation_macro_f1": 0.7678034079493412,
+      "parameters": {
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "trials": [
+        {
+          "parameters": {
+            "max_features": "sqrt",
+            "min_samples_leaf": 1
+          },
+          "validation_macro_f1": 0.7678034079493412
+        },
+        {
+          "parameters": {
+            "max_features": "sqrt",
+            "min_samples_leaf": 3
+          },
+          "validation_macro_f1": 0.7416892728177156
+        }
+      ]
+    },
+    "Logistic Regression": {
+      "validation_macro_f1": 0.6775597282409707,
+      "parameters": {
+        "logisticregression__C": 0.01
+      },
+      "trials": [
+        {
+          "parameters": {
+            "logisticregression__C": 0.01
+          },
+          "validation_macro_f1": 0.6775597282409707
+        },
+        {
+          "parameters": {
+            "logisticregression__C": 0.1
+          },
+          "validation_macro_f1": 0.668182278953928
+        },
+        {
+          "parameters": {
+            "logisticregression__C": 1.0
+          },
+          "validation_macro_f1": 0.6358199049586538
+        }
+      ]
+    }
+  },
+  "winner_by_validation": "Random Forest"
+}

@@ -1,0 +1,15 @@
+{
+  "cpu_threads": 3,
+  "warmup": 4,
+  "batch": 1,
+  "n": 8,
+  "median_ms": 2024.5855499999834,
+  "files": {
+    "results/accuracy_runs/20261210-235541-152477/deployed.pt": 9529025,
+    "results/accuracy_runs/20261210-235541-152477/containers/adapter.pt": 16591393,
+    "results/accuracy_runs/20261210-235541-152477/material/adapter.pt": 19896545,
+    "results/full_data/runs/20261210-230602-64def5/deployed.pt": 16359965,
+    ".cache/dinov2-base/model.safetensors": 346345912,
+    ".cache/siglip2-base-384/model.safetensors": 1501968264
+  }
+}
